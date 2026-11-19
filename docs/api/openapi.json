@@ -4,10 +4,26 @@
       "AddCommentDto": {
         "properties": {
           "blocks": {
-            "description": "Optional rich-text structure. When omitted, the note is stored as a single text block.",
+            "description": "Optional rich-text structure: text blocks (with optional bold, italic, strike or code marks), user mentions, and http(s) links with their own text. When omitted, the note is stored as a single text block. `text` stays the plain-text rendering, so write links in it as \"text (url)\" and leave out formatting markers.",
             "example": [
               {
-                "text": "Talk to ",
+                "marks": [
+                  "bold"
+                ],
+                "text": "Refund approved",
+                "type": "text"
+              },
+              {
+                "text": " for ",
+                "type": "text"
+              },
+              {
+                "text": "order 1042",
+                "type": "link",
+                "url": "https://shop.example.com/admin/orders/1042"
+              },
+              {
+                "text": ", ",
                 "type": "text"
               },
               {
@@ -15,13 +31,32 @@
                 "user_id": "17"
               },
               {
-                "text": " about the refund",
+                "text": " please ship today",
                 "type": "text"
               }
             ],
             "items": {
-              "$ref": "#/components/schemas/TextBlockDto"
+              "discriminator": {
+                "mapping": {
+                  "link": "#/components/schemas/RichTextLinkBlockDto",
+                  "text": "#/components/schemas/RichTextTextBlockDto",
+                  "user": "#/components/schemas/RichTextUserBlockDto"
+                },
+                "propertyName": "type"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/RichTextTextBlockDto"
+                },
+                {
+                  "$ref": "#/components/schemas/RichTextUserBlockDto"
+                },
+                {
+                  "$ref": "#/components/schemas/RichTextLinkBlockDto"
+                }
+              ]
             },
+            "maxItems": 500,
             "type": "array"
           },
           "text": {
@@ -235,7 +270,7 @@
         "properties": {
           "activity_data": {
             "additionalProperties": true,
-            "description": "Shape depends on activity_type. assigned: assigned_to, previously_assigned_to, assigned_to_inbox, previously_assigned_to_inbox. unassigned: previously_assigned_to, assigned_to_inbox, previously_assigned_to_inbox. status_change: from, to, reason. priority_change: from, to. comment: text, blocks, mentions.",
+            "description": "Shape depends on activity_type. assigned: assigned_to, previously_assigned_to, assigned_to_inbox, previously_assigned_to_inbox. unassigned: previously_assigned_to, assigned_to_inbox, previously_assigned_to_inbox. status_change: from, to, reason. priority_change: from, to. comment: text, blocks (text with optional marks, user, link), mentions.",
             "example": {
               "blocks": [
                 {
@@ -1107,6 +1142,113 @@
         ],
         "type": "object"
       },
+      "RichTextLinkBlockDto": {
+        "properties": {
+          "marks": {
+            "description": "Inline formatting applied to the whole block. Omit (or send an empty array) for plain text.",
+            "example": [
+              "bold"
+            ],
+            "items": {
+              "enum": [
+                "bold",
+                "italic",
+                "strike",
+                "code"
+              ],
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": true
+          },
+          "text": {
+            "description": "Text shown for the link. Defaults to the URL when omitted.",
+            "example": "order 1042",
+            "maxLength": 1000,
+            "type": "string"
+          },
+          "type": {
+            "default": "link",
+            "enum": [
+              "link"
+            ],
+            "example": "link",
+            "type": "string"
+          },
+          "url": {
+            "description": "Absolute http(s) URL the link points to.",
+            "example": "https://shop.example.com/admin/orders/1042",
+            "format": "uri",
+            "maxLength": 2048,
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "url"
+        ],
+        "type": "object"
+      },
+      "RichTextTextBlockDto": {
+        "properties": {
+          "marks": {
+            "description": "Inline formatting applied to the whole block. Omit (or send an empty array) for plain text.",
+            "example": [
+              "bold"
+            ],
+            "items": {
+              "enum": [
+                "bold",
+                "italic",
+                "strike",
+                "code"
+              ],
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": true
+          },
+          "text": {
+            "description": "Text content. Line breaks are \"\\n\".",
+            "example": "Refund approved",
+            "maxLength": 20000,
+            "type": "string"
+          },
+          "type": {
+            "default": "text",
+            "enum": [
+              "text"
+            ],
+            "example": "text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "type"
+        ],
+        "type": "object"
+      },
+      "RichTextUserBlockDto": {
+        "properties": {
+          "type": {
+            "default": "user",
+            "enum": [
+              "user"
+            ],
+            "example": "user",
+            "type": "string"
+          },
+          "user_id": {
+            "description": "ID of the mentioned teammate",
+            "example": "17",
+            "type": "string"
+          }
+        },
+        "required": [
+          "type"
+        ],
+        "type": "object"
+      },
       "SendMessageDto": {
         "properties": {
           "attachments": {
@@ -1291,33 +1433,6 @@
         },
         "required": [
           "data"
-        ],
-        "type": "object"
-      },
-      "TextBlockDto": {
-        "properties": {
-          "text": {
-            "description": "Text content (for text blocks)",
-            "example": "Reminder to talk to ",
-            "type": "string"
-          },
-          "type": {
-            "description": "Type of the block",
-            "enum": [
-              "text",
-              "user"
-            ],
-            "example": "text",
-            "type": "string"
-          },
-          "user_id": {
-            "description": "User ID (for user blocks)",
-            "example": "UUS83BYQ3",
-            "type": "string"
-          }
-        },
-        "required": [
-          "type"
         ],
         "type": "object"
       },
