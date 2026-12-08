@@ -21,11 +21,23 @@ Expand a card (the chevron) to see its details: a **Channel status** toggle (tur
 Connecting a new SMS number, WhatsApp number, or email address is done from the relevant channel's settings. Because phone numbers and WhatsApp Business accounts require provisioning and verification with the underlying providers, **SMS and WhatsApp channels are typically set up with the Interline team**. **Email is self-serve** — see [Connecting an Email Channel](email-channel.md).
 
 - **SMS** — a phone number capable of sending/receiving texts (and MMS for images).
-- **WhatsApp** — a WhatsApp Business number; outbound campaigns use **approved templates** (see [Broadcast](../broadcast/index.md)).
+- **WhatsApp** — a WhatsApp Business number; outbound campaigns use **approved templates** (see [Broadcast](../broadcast/index.md)). If the Facebook sign-in window won't open on your network, see [Connecting WhatsApp: what needs to be allowed](#connecting-whatsapp-what-needs-to-be-allowed).
 - **Email** — connected self-serve by signing in with the Google or Microsoft account you want to use. See [Connecting an Email Channel](email-channel.md) for the step-by-step guide.
 
 !!! tip "Channel status toggle"
     Use the **Channel status** toggle to pause a channel without removing it — useful during maintenance or if you temporarily stop using a number.
+
+## Connecting WhatsApp: what needs to be allowed
+
+This is only needed when you **connect a WhatsApp channel** — not for day-to-day use.
+
+During setup, Interline opens a Facebook sign-in in a pop-up window. Some company networks block it. If the Facebook window doesn't open, stays blank, or closes with an error, ask your IT team or web-filtering provider to allow these hostnames — in addition to the ones listed in [If you have problems loading the page](../network-requirements.md):
+
+- `*.facebook.com`
+- `*.facebook.net`
+- `*.fbcdn.net`
+
+Pop-ups must also be allowed for `app.interline.chat` in the browser (and in any pop-up blocker your company uses), because the Facebook sign-in opens in a pop-up window.
 
 ## Default signature
 

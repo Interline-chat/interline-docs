@@ -53,6 +53,7 @@ nav:
   - Home: index.md
   - Getting Started: getting-started.md
   - Mobile & Desktop Apps: apps.md
+  - Problems Loading the Page: network-requirements.md
   - Agent Guide:
       - Overview: agent/index.md
       - Mailboxes & Inboxes: agent/mailboxes.md
