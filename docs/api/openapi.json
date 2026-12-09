@@ -242,6 +242,10 @@
           "whatsapp_id": {
             "nullable": true,
             "type": "string"
+          },
+          "whatsapp_username": {
+            "nullable": true,
+            "type": "string"
           }
         },
         "required": [
@@ -251,6 +255,7 @@
           "email",
           "phone_number",
           "whatsapp_id",
+          "whatsapp_username",
           "profile_image",
           "last_contact_date",
           "tags",
@@ -844,6 +849,10 @@
           "whatsapp_id": {
             "nullable": true,
             "type": "string"
+          },
+          "whatsapp_username": {
+            "nullable": true,
+            "type": "string"
           }
         },
         "required": [
@@ -853,6 +862,7 @@
           "email",
           "phone_number",
           "whatsapp_id",
+          "whatsapp_username",
           "profile_image",
           "last_contact_date",
           "tags",
