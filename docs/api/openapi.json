@@ -87,6 +87,68 @@
         },
         "type": "object"
       },
+      "AttachmentDownloadDto": {
+        "properties": {
+          "expires_in": {
+            "description": "Seconds until the download URL expires.",
+            "example": 3600,
+            "type": "number"
+          },
+          "filename": {
+            "example": "invoice.pdf",
+            "type": "string"
+          },
+          "url": {
+            "example": "https://s3.example.com/bucket/key?signature=...",
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "expires_in",
+          "filename"
+        ],
+        "type": "object"
+      },
+      "AttachmentDto": {
+        "properties": {
+          "filename": {
+            "example": "invoice.pdf",
+            "type": "string"
+          },
+          "id": {
+            "example": 42,
+            "type": "number"
+          },
+          "mime_type": {
+            "example": "application/pdf",
+            "type": "string"
+          },
+          "size": {
+            "example": 20480,
+            "type": "number"
+          },
+          "type": {
+            "enum": [
+              "image",
+              "video",
+              "audio",
+              "voice_note",
+              "file"
+            ],
+            "example": "file",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "filename",
+          "mime_type",
+          "size"
+        ],
+        "type": "object"
+      },
       "ChannelDto": {
         "properties": {
           "created_at": {
@@ -973,6 +1035,13 @@
       },
       "MessageDto": {
         "properties": {
+          "attachments": {
+            "description": "Attachments currently stored for the message. Files sent as remote URLs are imported asynchronously and appear here after processing.",
+            "items": {
+              "$ref": "#/components/schemas/AttachmentDto"
+            },
+            "type": "array"
+          },
           "content": {
             "example": "Hello, your order has shipped!",
             "type": "string"
@@ -1034,7 +1103,8 @@
           "sender_type",
           "reply_to_message_id",
           "status",
-          "sent_at"
+          "sent_at",
+          "attachments"
         ],
         "type": "object"
       },
@@ -1110,7 +1180,7 @@
       "ReplyDto": {
         "properties": {
           "attachment_ids": {
-            "description": "IDs of previously uploaded attachments to include.",
+            "description": "IDs of previously uploaded attachments that are not yet linked to a message.",
             "items": {
               "type": "number"
             },
@@ -2374,6 +2444,74 @@
   },
   "openapi": "3.0.0",
   "paths": {
+    "/v1/attachments/{id}/download": {
+      "get": {
+        "description": "Return a fresh presigned URL valid for one hour to download the attachment file. Use the attachment id returned in a message.",
+        "operationId": "AttachmentsV1Controller_download_v1",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "example": 42,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AttachmentDownloadDto"
+                }
+              }
+            },
+            "description": "Presigned download URL"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailDto"
+                }
+              }
+            },
+            "description": "Unauthorized - invalid API key"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InsufficientScopeProblemDto"
+                }
+              }
+            },
+            "description": "Forbidden - insufficient scope"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailDto"
+                }
+              }
+            },
+            "description": "Attachment not found"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get a download URL for an attachment",
+        "tags": [
+          "Attachments"
+        ]
+      }
+    },
     "/v1/channels": {
       "get": {
         "description": "Retrieve all active channels for your organization. Returns channel ID, name, type (whatsapp, email, etc.), and status.",
