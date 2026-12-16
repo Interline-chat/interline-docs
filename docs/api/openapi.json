@@ -804,6 +804,29 @@
         ],
         "type": "object"
       },
+      "CreatedByDto": {
+        "properties": {
+          "id": {
+            "type": "number"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "description": "Only user creators are exposed",
+            "enum": [
+              "user"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "id",
+          "name"
+        ],
+        "type": "object"
+      },
       "FieldErrorDto": {
         "properties": {
           "field": {
@@ -2011,6 +2034,16 @@
           "created_at": {
             "example": "2025-01-27T10:10:00Z",
             "type": "string"
+          },
+          "created_by": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CreatedByDto"
+              }
+            ],
+            "description": "The user who created this webhook, or null for webhooks created via the API",
+            "nullable": true,
+            "type": "object"
           },
           "disabled_at": {
             "example": null,
