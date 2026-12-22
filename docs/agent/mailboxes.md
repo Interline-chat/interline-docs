@@ -58,7 +58,7 @@ Above the list you can **sort** the conversations five ways:
 
 You can also **filter by channel** with the **All Channels** dropdown — switch to just SMS, just WhatsApp, or just email when you want to focus on one channel.
 
-![Sorting the Inbox conversation list by Newest, Oldest, and Awaiting response](../assets/media/inbox-sorting.gif){ width="760" }
+![Sorting the Inbox conversation list by Longest open](../assets/media/inbox-sorting.gif){ width="760" }
 
 For more filters, click the **filter** icon next to *All Channels*. You can filter by **Tags**, **Assigned To**, **Channel**, **Inbox**, or [**Blocked**](contacts.md#see-blocked-conversations). Click **Apply filters** when you're done.
 

@@ -63,7 +63,7 @@ Each answer shows its **sources**. Check them before you act on it, because answ
 
 To **tag** a contact, click **+ Add tag**, search for a tag (or create a new one), and press the **+** to apply it. To add a **note**, click the pencil next to Notes, type your note, and **Save**. Both update instantly:
 
-![Expanding the contact panel, adding a VIP tag, and saving a note](../assets/media/inbox-contact-panel.gif){ width="760" }
+![Expanding the contact panel and adding a VIP tag](../assets/media/inbox-contact-panel.gif){ width="760" }
 
 !!! tip
     Tags and audiences aren't just labels — they're what powers targeted [Broadcast](../broadcast/index.md) campaigns and [Keywords](../keywords/index.md) sign-ups. Keeping contacts well-tagged pays off when you send.
