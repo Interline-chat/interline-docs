@@ -22,7 +22,7 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 | [Importing Contacts](contacts-import.md) | Bulk CSV import (with field mapping) and adding single contacts. |
 | [Audiences](audiences.md) | Manual and dynamic lists you send campaigns to. |
 | [Custom Fields & Tags](custom-fields.md) | Custom contact fields and the shared tag list. |
-| [Canned Replies](canned-messages.md) | Building the shared library of pre-written replies (with {variables}). |
+| [Canned Replies](canned-messages.md) | Pre-written replies your team can reuse, also known as snippets, templates, or saved replies. |
 | [AI Assistant](ai-assistant.md) | AI-drafted replies: business context, tone, knowledge base, AI credit usage, and AI in automations. |
 | [Broadcast (Campaigns)](../broadcast/index.md) | Sending SMS / WhatsApp campaigns to lists. |
 | [Automation](automation.md) | Auto-replies, keyword replies, assignment, closing rules, and custom flows. |

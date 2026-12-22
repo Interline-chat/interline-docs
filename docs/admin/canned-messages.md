@@ -1,10 +1,23 @@
 ---
-description: Create and manage canned replies in Interline — pre-written messages with rich text and personalization variables for faster agent responses.
+description: Canned replies in Interline, also called snippets, templates, saved replies, or quick replies — create, edit, and organize pre-written messages your team can insert.
 ---
 
-# Canned Replies
+# Canned Replies (Snippets)
 
-Canned replies are pre-written messages your agents can drop into a conversation instead of typing the same thing repeatedly. You manage the shared library under **Settings → Messages**.
+A canned reply is a message you write once and reuse. Your team can insert it into any conversation instead of typing the same answer again. You manage the shared library under **Settings → Messages**.
+
+!!! note "Looking for snippets or templates?"
+    Other tools call these **snippets**, **templates**, **saved replies**, or **quick replies**. In Interline they're all **canned replies**.
+
+    **WhatsApp templates are different.** Those are messages Meta has to approve, and you need them to message a customer after WhatsApp's 24-hour reply window closes, or to send a campaign. See [WhatsApp templates](channels.md#whatsapp-templates).
+
+| | Canned reply | WhatsApp template |
+|---|---|---|
+| **What it's for** | Answering faster | Messaging outside the 24-hour window, and campaigns |
+| **Works on** | SMS, WhatsApp, and email | WhatsApp only |
+| **Needs approval** | No, use it right away | Yes, from Meta |
+| **Can you edit it before sending?** | Yes | Only its variables |
+| **Where to manage it** | **Settings → Messages** | **Settings → Channels** → your WhatsApp number → **Templates** |
 
 Agents use these from the reply editor in the [Inbox](../agent/reading-and-replying.md#canned-replies); this page covers creating and maintaining them.
 
@@ -23,11 +36,11 @@ Agents use these from the reply editor in the [Inbox](../agent/reading-and-reply
 
 ### Personalize with variables
 
-Include **{variables}** like `{first_name}` in the reply, and they fill in with the contact's details when an agent inserts it — so a canned reply still reads personally.
+Use the **Aa** button in the toolbar under the reply to add details like the contact's first name. They fill in with the contact's details when an agent inserts the reply, so it still reads personally.
 
 !!! tip "What makes a good canned reply"
     Build canned replies for your most common, repeatable answers — order status, business hours, payment instructions, "we've received your message." Keep the names clear so agents can find the right one fast, and review the library periodically to retire ones you no longer use.
 
 ## How agents use them
 
-In a conversation, an agent opens the canned-reply picker from the reply toolbar, searches by name, and inserts the reply — then edits before sending if needed. See [Reading & Replying](../agent/reading-and-replying.md#canned-replies).
+In a conversation, an agent types **/** in the reply box, or clicks the **Canned replies** button in the toolbar, and picks a reply by name. They can edit it before sending. See [Reading & Replying](../agent/reading-and-replying.md#canned-replies).

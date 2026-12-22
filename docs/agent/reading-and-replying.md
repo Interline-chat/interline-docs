@@ -72,11 +72,14 @@ Nothing is sent automatically — the text lands in the editor for you to review
 
 ## Canned replies
 
-Canned replies are pre-written messages you can drop into the editor instead of typing the same thing over and over — things like “Thanks, we've received your order and will confirm shortly.”
+Canned replies (you may know them as **snippets**, **templates**, **saved replies**, or **quick replies**) are pre-written messages you can drop into the editor instead of typing the same thing over and over — things like “Thanks, we've received your order and will confirm shortly.”
 
-To use one, open the canned-reply picker from the reply editor and choose the reply you want. It's inserted into the editor, where you can edit it before sending.
+To use one, type **/** at the start of your reply or after a space, then type a word from its name and press **Enter**. Or click the **Canned replies** button in the toolbar and choose from the list. The reply goes into the editor, where you can edit it before sending.
 
-Canned replies can include **{variables}** — placeholders like `{first_name}` that fill in automatically with the contact's details, so a canned reply still reads as personal. Your admin manages the shared library of canned replies; see [Canned Replies](../admin/canned-messages.md).
+Canned replies can include variables, such as the contact's first name, that fill in automatically so the reply still reads as personal. Your admin manages the shared library of canned replies; see [Canned Replies](../admin/canned-messages.md).
+
+!!! note "Not the same as WhatsApp templates"
+    If WhatsApp shows that replies are closed, a canned reply can't be sent. Use an approved [WhatsApp template](../admin/channels.md#whatsapp-templates) instead.
 
 ![Inserting a canned reply into the editor from the canned-reply picker](../assets/media/inbox-canned-reply.gif){ width="760" }
 

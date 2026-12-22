@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{#- Same as the MkDocs default, but lastmod includes the time. Cloudflare AI
+    Search only re-reads pages whose lastmod is newer than its last sync, so a
+    date alone would hide a second deploy on the same day. -#}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for file in pages -%}
+    {% if not file.page.is_link and (file.page.abs_url or file.page.canonical_url) %}
+    <url>
+         <loc>{% if file.page.canonical_url %}{{ file.page.canonical_url|e }}{% else %}{{ file.page.abs_url|e }}{% endif %}</loc>
+         <lastmod>{{ build_date_utc.strftime('%Y-%m-%dT%H:%M:%SZ') }}</lastmod>
+    </url>
+    {%- endif -%}
+{% endfor %}
+</urlset>

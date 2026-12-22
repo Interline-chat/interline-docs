@@ -14,7 +14,7 @@ If you set up the workspace, manage the team, run campaigns, or configure settin
 - Work out of **shared inboxes** and your own conversations under **My Inbox** (All messages / Assigned to me).
 - See everything in **All messages**, filter by **channel**, or jump to a saved **custom view**.
 - **Sort** and organize conversations with **status**, **priority**, and **tags**.
-- Reply faster with **canned replies** and **attachments**.
+- Reply faster with **canned replies** (snippets) and **attachments**.
 - Collaborate with **internal comments** and **@mentions**.
 - **Open and close** conversations to manage your queue.
 - Stay on top of **notifications** for assignments, mentions, and new messages.

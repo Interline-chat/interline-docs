@@ -78,7 +78,7 @@ nav:
           - Importing Contacts: admin/contacts-import.md
           - Audiences: admin/audiences.md
           - Custom Fields & Tags: admin/custom-fields.md
-      - Canned Replies: admin/canned-messages.md
+      - Canned Replies (Snippets): admin/canned-messages.md
       - AI Assistant: admin/ai-assistant.md
       - Broadcast: broadcast/index.md
       - Automation:
