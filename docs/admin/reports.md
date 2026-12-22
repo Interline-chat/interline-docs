@@ -6,6 +6,8 @@ description: Interline Reports — first response time, agent performance, activ
 
 **Reports** (left navigation) shows how your team and channels are performing over time. There are seven reports, each on its own tab.
 
+[Open Reports in Interline :lucide-arrow-right:](https://app.interline.chat/reports){ .md-button target="_blank" rel="noopener" }
+
 ![The First response time report with period, inbox, and agent filters](../assets/media/reports-first-response.png){ width="820" }
 
 ## Filters and export

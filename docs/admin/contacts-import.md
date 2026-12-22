@@ -6,6 +6,8 @@ description: Bulk-import contacts into Interline from CSV with field mapping, ta
 
 Your contact database lives under **Contacts** in the left navigation. From there you can browse and search contacts, build **audiences** (lists/segments), add a single contact, or **bulk-import** from a CSV file.
 
+[Open Contacts in Interline :lucide-arrow-right:](https://app.interline.chat/contacts){ .md-button target="_blank" rel="noopener" }
+
 ## The Contacts page
 
 The **All Contacts** tab shows an overview — total contacts, new contacts, total audiences, and active contacts — followed by a searchable table (name, phone, email, audiences, last contacted). You can filter by channel and date, and open any contact's menu (**⋯**) to view or edit them. The **Audiences** tab manages your lists and segments.

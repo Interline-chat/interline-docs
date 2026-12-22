@@ -6,6 +6,8 @@ description: Set up an Interline keyword reply — answer words like HOURS or ME
 
 A keyword reply answers when a customer sends a specific word. They text `HOURS` and get your opening times, or text `JOIN` and get added to an audience. It's a type of [Automation](../admin/automation.md).
 
+[Open a new keyword reply in Interline :lucide-arrow-right:](https://app.interline.chat/automation/create/keyword-reply){ .md-button target="_blank" rel="noopener" }
+
 ![A keyword reply for the word hours, with the reply and a live preview](../assets/media/keyword-reply.png){ width="820" }
 
 ## Set it up

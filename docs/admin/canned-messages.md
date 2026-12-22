@@ -6,6 +6,8 @@ description: Canned replies in Interline, also called snippets, templates, saved
 
 A canned reply is a message you write once and reuse. Your team can insert it into any conversation instead of typing the same answer again. You manage the shared library under **Settings → Messages**.
 
+[Open Canned Replies in Interline :lucide-arrow-right:](https://app.interline.chat/settings/messages){ .md-button target="_blank" rel="noopener" }
+
 !!! note "Looking for snippets or templates?"
     Other tools call these **snippets**, **templates**, **saved replies**, or **quick replies**. In Interline they're all **canned replies**.
 

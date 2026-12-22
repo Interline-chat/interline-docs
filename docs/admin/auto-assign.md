@@ -6,6 +6,8 @@ description: Assign Interline conversations automatically — to a team, a perso
 
 This automation decides who gets a conversation. Use it to share new conversations between a team, send them to one person, or put them back in the queue.
 
+[Open a new assign automation in Interline :lucide-arrow-right:](https://app.interline.chat/automation/create/assign){ .md-button target="_blank" rel="noopener" }
+
 ![The Assign form: assign to a team, a person, or nobody, with a live preview](../assets/media/auto-assign-form.png){ width="820" }
 
 ## Set it up

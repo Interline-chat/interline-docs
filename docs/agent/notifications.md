@@ -6,6 +6,8 @@ description: Configure your Interline notifications — choose which events aler
 
 Notifications keep you on top of what needs your attention without constantly scanning the queue. You control your own alerts on the **Notifications** settings page.
 
+[Open your notification settings in Interline :lucide-arrow-right:](https://app.interline.chat/profile/notifications){ .md-button target="_blank" rel="noopener" }
+
 ## Opening notification settings
 
 Click your **name** in the top-right corner and choose **Notifications**. The page sits under your profile, next to **Profile**, **Preferences**, and **Signatures** — it's not in the main **Settings** menu. These settings are **personal** — each user configures their own; they don't affect teammates.

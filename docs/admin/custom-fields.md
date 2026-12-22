@@ -6,6 +6,8 @@ description: Add custom contact fields and manage tags in Interline to store and
 
 Beyond the built-in contact details (name, phone, email), you can add your own **custom fields** to store information specific to your business — and maintain the shared list of **tags**. Both live under **Settings → Contacts**, which has three tabs: **Custom fields**, **Tags**, and **Import history** (your past [contact imports](contacts-import.md#import-history)).
 
+[Open Custom Fields & Tags in Interline :lucide-arrow-right:](https://app.interline.chat/settings/contacts){ .md-button target="_blank" rel="noopener" }
+
 ## Custom fields
 
 Custom fields add extra, structured data to every contact (for example *Company Size*, *Account type*, *VIP status*). The **Custom fields** tab lists each field's **name**, **key**, **type**, and **created** date.

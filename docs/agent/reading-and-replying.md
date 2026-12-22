@@ -1,5 +1,5 @@
 ---
-description: Reply to clients in Interline — the reply editor, send options, scheduled messages, AI drafting, canned replies, attachments, and delivery status.
+description: Reply to clients in Interline — the reply editor, send options, WhatsApp's 24-hour rule, voice notes, email reply and forward, AI drafting, canned replies, attachments, and delivery status.
 ---
 
 # Reading & Replying
@@ -12,18 +12,54 @@ Click any conversation in the list to open it in the detail panel on the right. 
 
 The channel of each conversation is shown by its icon (email, SMS, or WhatsApp), so you always know how your reply will be delivered.
 
+Two useful tools at the top of a conversation:
+
+- **Find in conversation** — the magnifying glass searches the messages in this conversation.
+- **⋯ → Copy link** — copies a link to the conversation, so you can send it to a teammate.
+
+System entries such as *Conversation assigned* and *Closed* show between the messages. Click the **activity** button at the top to hide or show them.
+
 ## The reply editor
 
 Type your reply in the editor at the bottom of the conversation, then send.
 
 For **email** conversations the editor is a **rich text editor** — you can format with bold, italics, lists, and links, just like composing a normal email.
 
-For **SMS and WhatsApp**, formatting is simpler because the channels themselves are plain text (WhatsApp supports light formatting like bold and italics; SMS is plain). Interline shows the editor appropriate to the channel you're replying on.
+For **WhatsApp**, you can use bold, italic, and strikethrough, and customers see the formatting. **SMS** is plain text. Interline shows the editor that fits the channel you're replying on.
 
 If a [signature](signatures.md) is set up for the channel, the editor shows it below your draft with an **Insert signature** checkbox — it's appended when you send, and you can untick it for a single message.
 
 !!! tip "Saving a contact's name"
     The first time you reply to a new sender, Interline prompts you to **save their name to your contacts**. Do it — next time the conversation shows a name instead of a raw phone number or email address, which makes the whole inbox easier to scan. See [Contacts](contacts.md).
+
+## Replying to email
+
+At the bottom of an email conversation, choose:
+
+- **Reply** — opens the editor to answer the sender.
+- **Forward** — sends the email on to someone else. Enter who it goes to, and change the subject if you want.
+- **Internal note** — leaves a note only your team can see.
+
+## WhatsApp: when replies are closed
+
+WhatsApp lets a business reply freely for **24 hours** after the customer's last message. After that, the reply box shows **Replies closed … templates only until they write back**.
+
+![The reply box when WhatsApp replies are closed, with the Choose template button](../assets/media/composer-whatsapp-closed.png){ width="450" }
+
+To reach them anyway, click **Choose template**, pick an approved [WhatsApp template](../admin/channels.md#whatsapp-templates), fill in its variables, and click **Send template**. As soon as the customer writes back, you can type normally again.
+
+New WhatsApp conversations also have to start with a template. This is WhatsApp's rule, not an Interline setting.
+
+## Voice notes
+
+**Send one:** in a WhatsApp conversation, click the **microphone** in the reply box and start talking. You can pause, listen back, or discard it before you click **Send**. A voice note can be up to 10 minutes long. If you don't see the microphone, your admin may have turned off **Send voice notes** in [Company Settings](../admin/company-settings.md#audio), or your browser doesn't support recording.
+
+**Listen to one:** press play on the message. Click the speed button to play it faster. If your admin has turned on transcription, the text shows under the voice note, and you can search for it.
+
+## When a customer edits or deletes a WhatsApp message
+
+- **Edited** — the message updates and shows an **Edited** label. Hover over it to see when it changed and, if available, the original text.
+- **Deleted** — the message gets a red **Deleted by contact** label with the time.
 
 ## Send, Send and close, Send later
 
@@ -46,7 +82,7 @@ A scheduled message appears in the conversation marked **Scheduled for** with it
 
 ### Your send preferences
 
-Click your **name** (top right) → **View profile** → **Preferences** to set how sending works for you:
+Click your **name** (top right) → **View profile** → [**Preferences**](https://app.interline.chat/profile/preferences){ target="_blank" rel="noopener" } to set how sending works for you:
 
 ![The Preferences page with Default send button and Send shortcut](../assets/media/preferences-send.png){ width="658" }
 
@@ -87,15 +123,18 @@ Canned replies can include variables, such as the contact's first name, that fil
 
 You can attach files to your replies — images, PDFs, and other documents.
 
-- **Upload from your device** the same way you'd attach a file to an email.
-- **Pick from the cloud library** — a shared store of files your team uses often (price lists, brochures, forms), so you don't have to hunt for the same file each time.
+Click the **paperclip** and choose a file from your device. You can send:
+
+- **Images** (JPG, PNG, GIF, WebP), **video** (MP4, MOV), and **audio**
+- **PDF**, **Word**, **Excel**, and **PowerPoint** files
+- **Text** and **CSV** files
 
 !!! note "Channel limits"
-    What can be attached depends on the channel. Email handles most file types and larger sizes. SMS and WhatsApp have stricter limits on file type and size, and images may be sent as MMS on SMS. If an attachment can't be delivered on a given channel, Interline will let you know.
+    Files can be up to **10 MB**, or **1 MB** on SMS. Interline shrinks larger images for SMS when it can. If a file can't be sent on a channel, Interline tells you.
 
 ## Delivery status
 
-After you send, Interline shows the message's delivery state so you know it went through. A **delivered checkmark** appears on a message once the channel confirms it reached the recipient. If a message fails to deliver, it's flagged so you can follow up — for example by trying a different channel.
+After you send, Interline shows the message's delivery state so you know it went through. A **delivered checkmark** appears on a message once the channel confirms it reached the recipient. If a message fails, it shows a red warning icon. Hover over it to see the reason, then fix it or try a different channel.
 
 ## Awaiting response
 

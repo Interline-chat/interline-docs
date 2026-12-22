@@ -6,6 +6,8 @@ description: The Interline Dashboard — a live view of your open conversation q
 
 The **Dashboard** is the first item in the left navigation. It answers two questions at a glance: *what is waiting right now?* and *how busy have we been?*
 
+[Open the Dashboard in Interline :lucide-arrow-right:](https://app.interline.chat/dashboard){ .md-button target="_blank" rel="noopener" }
+
 ## Queue right now
 
 The top card is **live** — it updates by itself as conversations open, close, and get assigned.

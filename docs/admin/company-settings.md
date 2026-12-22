@@ -6,6 +6,8 @@ description: Configure Interline company settings — organization profile, time
 
 Company settings hold your organization's details, opening hours, and the defaults everyone in the workspace starts with. Find them under **Settings → Company** — it's the first item in the Settings menu and the page Settings opens on.
 
+[Open Company Settings in Interline :lucide-arrow-right:](https://app.interline.chat/settings/company){ .md-button target="_blank" rel="noopener" }
+
 The page has three tabs: **Profile**, **Business hours**, and **Preferences**. Each tab has a bar at the bottom: **Save changes** saves, **Discard** throws away what you changed.
 
 ![Settings → Company, Profile tab: organization details and address](../assets/media/company-settings-profile.png){ width="820" }

@@ -6,6 +6,8 @@ description: Create and manage shared inboxes in Interline — name, color, and 
 
 Inboxes are the shared queues your team works from. Each is a named space (often a team or topic) that members can access to handle conversations. You manage them under **Settings → Inboxes**.
 
+[Open Inboxes in Interline :lucide-arrow-right:](https://app.interline.chat/settings/inboxes){ .md-button target="_blank" rel="noopener" }
+
 The **Settings → Inboxes** screen has two tabs: **Inboxes** and **[Custom Views](custom-views.md)**. This page covers Inboxes; custom views have their own page.
 
 ## The inboxes list

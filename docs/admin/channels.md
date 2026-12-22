@@ -6,6 +6,8 @@ description: Connect and manage Interline channels — SMS, WhatsApp, and email 
 
 Channels are the ways Interline sends and receives messages: **SMS**, **WhatsApp**, and **Email**. You manage them under **Settings → Channels**.
 
+[Open Channels in Interline :lucide-arrow-right:](https://app.interline.chat/settings/channels){ .md-button target="_blank" rel="noopener" }
+
 ## The Channels page
 
 The Channels page shows a card for each channel type with a quick health summary:
@@ -44,8 +46,11 @@ SMS numbers don't have a Connection tab. A number provided by Interline shows **
 
 Each channel type's settings page has a link at the bottom of the list: **+ Activate new SMS number**, **+ Activate new WhatsApp number**, or **+ Add new email account**. Because phone numbers and WhatsApp Business accounts need provisioning and verification with the underlying providers, **SMS and WhatsApp channels are typically set up with the Interline team**. **Email is self-serve** — see [Connecting an Email Channel](email-channel.md).
 
+!!! note "SMS registration isn't available in the app yet"
+    In the US, business SMS numbers have to be registered with the phone carriers (10DLC) before they can send. You can't do this yourself in Interline yet. The Interline team registers your number for you; just ask your Interline contact.
+
 - **SMS** — a phone number capable of sending/receiving texts (and MMS for images).
-- **WhatsApp** — a WhatsApp Business number; outbound campaigns use **approved templates** (see [Broadcast](../broadcast/index.md)). If the Facebook sign-in window won't open on your network, see [Connecting WhatsApp: what needs to be allowed](#connecting-whatsapp-what-needs-to-be-allowed).
+- **WhatsApp** — a WhatsApp Business number. See [Connecting WhatsApp](whatsapp-channel.md) for the steps; outbound campaigns use **approved templates** (see [Broadcast](../broadcast/index.md)). If the Facebook sign-in window won't open on your network, see [Connecting WhatsApp: what needs to be allowed](#connecting-whatsapp-what-needs-to-be-allowed).
 - **Email** — connected self-serve by signing in with the Google or Microsoft account you want to use. See [Connecting an Email Channel](email-channel.md) for the step-by-step guide.
 
 ## Connecting WhatsApp: what needs to be allowed
@@ -70,7 +75,7 @@ Outside WhatsApp's 24-hour reply window, and for campaigns, WhatsApp only lets y
 
 ## WhatsApp usage and Meta costs
 
-WhatsApp messages are billed by Meta, and you pay Meta directly. To see what you've sent, click **Usage** at the bottom of the numbers list in **WhatsApp Settings**.
+WhatsApp messages are billed by Meta, and you pay Meta directly. To see what you've sent, open [**WhatsApp Settings → Usage**](https://app.interline.chat/settings/channels/whatsapp/usage){ target="_blank" rel="noopener" }, at the bottom of the numbers list.
 
 ![WhatsApp Usage: messages and Meta's estimated cost, by category and by account](../assets/media/whatsapp-usage.png){ width="830" }
 
@@ -111,4 +116,4 @@ In the composer, agents see an **Insert signature** checkbox with a preview of w
 Each channel sends its new conversations to the inbox set under **Inbox** on its **General** tab. An [assign automation](auto-assign.md) can hand them to a person or team. When sending a [campaign](../broadcast/index.md) or replying in the [Inbox](../agent/index.md), you choose which channel/number it goes out from.
 
 !!! note
-    If you need a new SMS or WhatsApp number connected, reach out to your Interline contact. Email accounts can be connected yourself — see [Connecting an Email Channel](email-channel.md).
+    If you need a new SMS or WhatsApp number connected, reach out to your Interline contact. For the steps, see [Connecting WhatsApp](whatsapp-channel.md) and [Connecting an Email Channel](email-channel.md).

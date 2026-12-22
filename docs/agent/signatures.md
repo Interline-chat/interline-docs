@@ -6,6 +6,8 @@ description: Set up your personal message signature in Interline — per-channel
 
 A signature is a short sign-off that Interline adds to your outgoing messages — your name, your company, maybe a phone number or website. Set it once and it's appended automatically when you send, so every reply goes out consistent and professional.
 
+[Open your signatures in Interline :lucide-arrow-right:](https://app.interline.chat/profile/signatures){ .md-button target="_blank" rel="noopener" }
+
 Signatures come in two levels:
 
 - **Your personal signature** — set by you, for you, under your profile. This page covers it.

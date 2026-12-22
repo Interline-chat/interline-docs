@@ -6,6 +6,8 @@ description: Automate Interline with auto-replies, keyword replies, assignment, 
 
 Automations handle messages and conversations for you: they reply, assign, tag, and close without anyone doing it by hand. You build and manage them from **Automation** in the left navigation.
 
+[Open Automation in Interline :lucide-arrow-right:](https://app.interline.chat/automation){ .md-button target="_blank" rel="noopener" }
+
 Managers and admins create and edit automations. Agents see a note that automations are managed by their admins.
 
 ## The Automations page

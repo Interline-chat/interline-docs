@@ -15,6 +15,7 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 | [Dashboard](dashboard.md) | Live queue, open conversations per agent, and message volume. |
 | [Company Settings](company-settings.md) | Organization info, timezone, business hours, and workspace preferences. |
 | [Channels](channels.md) | Connecting and managing SMS, WhatsApp, and Email channels. |
+| [Connecting WhatsApp](whatsapp-channel.md) | Connecting a WhatsApp number, finishing setup, and reconnecting. |
 | [Users & Roles](users-roles.md) | Adding users, assigning roles (Admin / Manager / Agent) and inbox access. |
 | [Teams](teams.md) | Groups of users that automations assign conversations to. |
 | [Inboxes](inboxes.md) | Creating shared inboxes (name, color, members). |

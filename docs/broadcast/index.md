@@ -6,6 +6,8 @@ description: Send SMS and WhatsApp broadcast campaigns in Interline — choose a
 
 Broadcast lets you send a message to many contacts at once — order reminders, promotions, holiday greetings, surveys. In Interline these are called **Campaigns**, and you build them from the **Campaigns** area in the left navigation.
 
+[Open Campaigns in Interline :lucide-arrow-right:](https://app.interline.chat/campaigns){ .md-button target="_blank" rel="noopener" }
+
 This is an admin/manager activity. Front-line conversation handling lives in the [Agent Guide](../agent/index.md).
 
 ## The campaign list

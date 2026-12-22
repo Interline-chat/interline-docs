@@ -68,6 +68,7 @@ nav:
       - Dashboard: admin/dashboard.md
       - Company Settings: admin/company-settings.md
       - Channels: admin/channels.md
+      - Connecting WhatsApp: admin/whatsapp-channel.md
       - Connecting Email: admin/email-channel.md
       - Microsoft 365 Admin Approval: admin/microsoft-admin-approval.md
       - Users & Roles: admin/users-roles.md

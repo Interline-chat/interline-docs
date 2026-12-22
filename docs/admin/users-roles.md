@@ -6,6 +6,8 @@ description: Add users to Interline and assign roles (Admin, Manager, Agent) and
 
 Your team members are managed under **Settings → Users**. From here you add people, set their role, control which inboxes they can see, and remove people who leave.
 
+[Open Users in Interline :lucide-arrow-right:](https://app.interline.chat/settings/users){ .md-button target="_blank" rel="noopener" }
+
 ## The user list
 
 The list shows every user with their **full name**, **role**, **status**, **email address**, and **last activity**, plus a count of users and inboxes in the top-right corner. You can search by name and filter by role.

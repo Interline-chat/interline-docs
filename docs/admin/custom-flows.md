@@ -7,6 +7,8 @@ description: Build a custom flow in Interline — combine replies, checks, waits
 !!! note "Beta"
     Custom flows are in beta, so some details may change.
 
+[Open a new custom flow in Interline :lucide-arrow-right:](https://app.interline.chat/automation/create/custom){ .md-button target="_blank" rel="noopener" }
+
 A custom flow is an automation you build step by step. Use one when a template isn't enough, for example to reply one way when you're open and another when you're closed, or to ask a question and wait for the answer.
 
 ![A custom flow that checks business hours, then sends a message or adds an internal comment](../assets/media/custom-flow.png){ width="760" }

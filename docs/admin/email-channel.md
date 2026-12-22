@@ -6,6 +6,8 @@ description: Connect a Google (Gmail / Google Workspace) or Microsoft (Outlook /
 
 Interline connects directly to your **Google** (Gmail / Google Workspace) or **Microsoft** (Outlook / Microsoft 365) account, so email lands in your Interline inboxes alongside SMS and WhatsApp — and replies go out from your real address.
 
+[Open Email Settings in Interline :lucide-arrow-right:](https://app.interline.chat/settings/channels/email){ .md-button target="_blank" rel="noopener" }
+
 Connecting takes about two minutes and doesn't require any DNS or IT setup: you sign in with the account you want to connect, and Interline takes care of the rest.
 
 !!! note "Who can do this"

@@ -6,6 +6,8 @@ description: Create teams in Interline and let automations share incoming conver
 
 A **team** is a group of users that automations can assign conversations to. Instead of routing every new conversation to one person, you point an automation at a team and Interline picks a member for you.
 
+[Open Teams in Interline :lucide-arrow-right:](https://app.interline.chat/settings/teams){ .md-button target="_blank" rel="noopener" }
+
 Teams are different from [inboxes](inboxes.md): an inbox decides **who can see** a conversation, a team decides **who gets assigned** to it.
 
 Manage teams in **Settings → Teams**.

@@ -6,6 +6,8 @@ description: Set up the Interline AI Assistant — describe your business, set t
 
 The AI Assistant helps agents write replies faster. It can **suggest a reply** to the customer's latest message, **write a draft** from a short description, and **refine** what an agent has typed. An agent always reviews and sends the message — the assistant never sends anything by itself.
 
+[Open AI Assistant settings in Interline :lucide-arrow-right:](https://app.interline.chat/settings/ai){ .md-button target="_blank" rel="noopener" }
+
 Set it up in **Settings → AI Assistant**. The page has four tabs: **General**, **Knowledge base**, **Usage**, and **Automations** (Beta).
 
 ## General

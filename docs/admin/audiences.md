@@ -6,6 +6,8 @@ description: Build Interline audiences — manual lists and dynamic, rule-based 
 
 An **audience** is a list of contacts you send [campaigns](../broadcast/index.md) to. You manage them on the **Audiences** tab of the **Contacts** page. Each audience shows its **name**, **description**, **type**, **contact count**, and **created** date.
 
+[Open Audiences in Interline :lucide-arrow-right:](https://app.interline.chat/contacts?tab=audiences){ .md-button target="_blank" rel="noopener" }
+
 ## Two kinds of audience
 
 - **Manual** — a fixed list you build by hand or by [import](contacts-import.md). Contacts stay in it until you remove them. Best for a specific, known set of people.

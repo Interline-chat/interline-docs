@@ -1,10 +1,27 @@
 ---
-description: Collaborate in the Interline Inbox — assign conversations, leave internal comments, @mention teammates, and open or close threads.
+description: Collaborate in the Interline Inbox — see who's viewing or typing, set your status, assign conversations, leave internal comments, @mention teammates, and close threads.
 ---
 
 # Team Collaboration
 
 The Inbox is a shared workspace, so the most important thing is that the team stays coordinated — no two people replying to the same client, and nothing dropped because everyone assumed someone else had it. Interline handles this with assignment, internal comments, and a clear closing flow.
+
+## See who else is there
+
+When a teammate has the same conversation open, their photo shows at the top. Hover over it to see names. If they're typing, or you start a reply while they're looking, a line above the reply box tells you, for example *Dana (teammate) is typing…* Check with them before you both answer.
+
+## Your status
+
+Click your **name** (top right) and pick a status:
+
+- **Available** — green dot
+- **Away** — yellow dot
+- **Do not disturb** — red dot
+
+Teammates see the dot on your photo. It's gray when you're offline. If you're idle for a while, Interline sets you to **Away** by itself; your admin chooses how long in [Company Settings](../admin/company-settings.md#presence).
+
+!!! note "Status and automatic assignment are separate"
+    Your status doesn't stop a team from assigning you conversations. That's the **Availability** switch on the [team page](../admin/teams.md#availability).
 
 ## Assigning conversations
 
@@ -16,7 +33,7 @@ Use assignment to hand a conversation to the right specialist, to claim a conver
 
 Internal comments are notes you leave **on a conversation that the client never sees**. They're for the team only.
 
-Use them to add context before handing a conversation off (“Spoke to this client yesterday, they're waiting on a quote”), to ask a colleague a question, or to record a decision. Comments appear inline in the conversation history, visually distinct from the actual messages so there's no risk of confusing an internal note with a client reply.
+Use them to add context before handing a conversation off (“Spoke to this client yesterday, they're waiting on a quote”), to ask a colleague a question, or to record a decision. Comments appear inline in the conversation history, visually distinct from the actual messages so there's no risk of confusing an internal note with a client reply. You can format comments and add links.
 
 ### @mentions
 

@@ -6,6 +6,8 @@ description: Create saved, filtered conversation views in Interline — private 
 
 A **custom view** is a saved, named, filtered list of conversations — for example "High priority", "WhatsApp only", or "My email". Views appear in the **Inbox** left rail under **Custom Views**, giving agents one-click access to the slice of conversations they care about.
 
+[Open Custom Views in Interline :lucide-arrow-right:](https://app.interline.chat/settings/inboxes/custom-views){ .md-button target="_blank" rel="noopener" }
+
 Views can be created and managed in two places: from the **Inbox** (the **+ Add View** button in the left rail) and under **Settings → Inboxes → Custom Views**.
 
 ## The custom views list
