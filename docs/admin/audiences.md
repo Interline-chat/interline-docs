@@ -24,7 +24,7 @@ An **audience** is a list of contacts you send [campaigns](../broadcast/index.md
 
 ## How audiences are used
 
-When you send a [Broadcast campaign](../broadcast/index.md), you pick one or more audiences as the recipients, and the builder shows the total recipient count. [Keyword campaigns](../keywords/index.md) can also **add contacts to an audience** automatically (the "text JOIN to sign up" pattern), and [imports](contacts-import.md) can drop a whole batch into an audience.
+When you send a [Broadcast campaign](../broadcast/index.md), you pick one or more audiences as the recipients, and the builder shows the total recipient count. [Keyword replies](../keywords/index.md) can also **add contacts to an audience** automatically (the "text JOIN to sign up" pattern), and [imports](contacts-import.md) can drop a whole batch into an audience.
 
 !!! tip "Keep audiences purposeful"
     Build audiences around how you actually send — by location, interest, plan, or signup source. Combine with [tags and custom fields](custom-fields.md) so your dynamic segments can be precise.

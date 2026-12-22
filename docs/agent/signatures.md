@@ -19,7 +19,7 @@ Click your name (top right) → **View profile** → **Signatures**.
 
 1. Pick the **Channel**. Signatures are per channel, so you can sign emails one way and texts another — a fuller signature on email, a short one on SMS.
 2. Click **Add signature**.
-3. Type your signature. Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to drop in dynamic values (see [Variables](#variables) below).
+3. Type your signature. On email channels you can also [format it and add a logo](#email-formatting-and-logo). Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to drop in dynamic values (see [Variables](#variables) below).
 4. The **Preview** next to the box shows exactly how it will read, with the variables filled in.
 5. Click **Save signature**, then repeat for any other channels you send from.
 
@@ -28,9 +28,21 @@ Click your name (top right) → **View profile** → **Signatures**.
 !!! note "Turning it off"
     Once your signature is saved, an **Offer in the composer** toggle appears above it. Switch it off and the channel's default signature is used instead — if the admin has set one. **Delete** removes your signature for that channel.
 
+## Email: formatting and logo
+
+On **email** channels the signature box has a formatting toolbar for things like bold, lists, and links.
+
+To add a logo, click **Add logo** and choose a **PNG or JPEG up to 1 MB**. Then you can:
+
+- Fill in the **Alternative text**, which shows if the image doesn't load.
+- Drag **Width** to resize it, up to 320 px.
+- Swap it with **Replace logo**, or remove it with the trash icon.
+
+**SMS** and **WhatsApp** signatures are plain text.
+
 ## Variables
 
-Signatures are **plain text** — HTML isn't supported — but they can include **variables**: placeholders that fill in automatically when the message is sent. Insert them with the variable buttons under the signature box, or type them directly.
+Signatures can include **variables**: placeholders that fill in automatically when the message is sent. Insert them with the variable buttons under the signature box, or type them directly.
 
 ![The signature editor: variable buttons under the box and a live preview](../assets/media/signatures-channel-default.png){ width="800" }
 

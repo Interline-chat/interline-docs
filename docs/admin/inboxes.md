@@ -34,4 +34,4 @@ The inbox list shows how many members each inbox has.
 An agent only sees conversations in the inboxes they're a member of — plus any conversation assigned directly to them. See [Mailboxes & Inboxes](../agent/mailboxes.md) for the agent's view.
 
 !!! tip "Structure inboxes around how work is divided"
-    Common setups are by **team** (Support, Sales, Billing), by **brand/number**, or by **channel focus**. Then use [Auto-assign rules](automation.md) to route incoming messages to the right inbox automatically.
+    Common setups are by **team** (Support, Sales, Billing), by **brand/number**, or by **channel focus**. Then set each [channel's inbox](channels.md#general) so messages land in the right place.

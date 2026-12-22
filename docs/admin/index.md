@@ -23,9 +23,9 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 | [Audiences](audiences.md) | Manual and dynamic lists you send campaigns to. |
 | [Custom Fields & Tags](custom-fields.md) | Custom contact fields and the shared tag list. |
 | [Canned Replies](canned-messages.md) | Building the shared library of pre-written replies (with {variables}). |
-| [AI Assistant](ai-assistant.md) | AI-drafted replies: business context, tone, knowledge base, and AI credit usage. |
+| [AI Assistant](ai-assistant.md) | AI-drafted replies: business context, tone, knowledge base, AI credit usage, and AI in automations. |
 | [Broadcast (Campaigns)](../broadcast/index.md) | Sending SMS / WhatsApp campaigns to lists. |
-| [Automation](automation.md) | Auto-assign routing, auto-responders, and keyword campaigns. |
+| [Automation](automation.md) | Auto-replies, keyword replies, assignment, closing rules, and custom flows. |
 | [Reports](reports.md) | Response times, agent performance, message and broadcast delivery. |
 
 ## Where things live in the app
@@ -33,8 +33,9 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 - **Dashboard** (left nav) → [Dashboard](dashboard.md).
 - **Reports** (left nav) → [Reports](reports.md).
 - **Campaigns** (left nav) → [Broadcast](../broadcast/index.md).
-- **Automation** (left nav) → [Automation](automation.md): auto-assign, auto-responders, keyword campaigns.
+- **Automation** (left nav) → [Automation](automation.md): auto-replies, keyword replies, assignment, and custom flows.
 - **Contacts** (left nav) → [Importing Contacts](contacts-import.md), [Audiences](audiences.md).
+
 **Settings** (left nav) opens on **Company**. A menu down the left side of every settings page groups the rest into **Workspace** and **Messaging**:
 
 **Workspace**
@@ -43,6 +44,7 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 - **Users** → [Users & Roles](users-roles.md).
 - **Teams** → [Teams](teams.md).
 - **Integrations** (admins only) → [API keys](../api/index.md), [Webhooks](../api/webhooks.md), and [Zapier](../integrations/zapier.md).
+- **Billing** (admins only) — for most organizations, the Interline team handles invoices and there's nothing to set up here.
 
 **Messaging**
 
@@ -56,5 +58,3 @@ Each settings page has a **Learn more** link in its top-right corner that opens 
 
 Your own notifications, send preferences, and signature aren't under Settings — they're under your profile (click your name, top right). See [Notifications](../agent/notifications.md) and [Signatures](../agent/signatures.md).
 
-!!! note "Coming soon"
-    **Billing** (subscription and payment methods) appears in the Settings menu marked **Soon** and will be documented here once available.

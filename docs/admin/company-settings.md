@@ -24,7 +24,7 @@ These details also feed the `{{org...}}` variables in [signatures](../agent/sign
 
 ## Business hours
 
-**Business hours** sets when your business is open. Outside these hours, auto-responders can reply for you.
+**Business hours** sets when your business is open. Outside these hours, an [auto-reply](auto-responders.md) can answer for you.
 
 ![The Business hours tab: Open hours toggle, quick presets, and a start and end time per day](../assets/media/company-settings-business-hours.png){ width="660" }
 
@@ -35,7 +35,7 @@ These details also feed the `{{org...}}` variables in [signatures](../agent/sign
 
 Under the table, a summary shows how many days and hours a week you're open. Times are in the timezone set on the **Profile** tab.
 
-Business hours drive the **Business hours** schedule option used by [auto-responders](auto-responders.md) and [keyword campaigns](../keywords/index.md), so an automation set to "Business hours" responds only during the hours you set here.
+[Auto-replies](auto-responders.md), [keyword replies](../keywords/index.md), and [custom flows](custom-flows.md) use these hours to tell whether you're open or closed. An auto-reply can also have its own hours.
 
 !!! tip "Set timezone and hours first"
     Configure your **timezone** and **business hours** early. Automations that respond "during business hours" rely on them, so after-hours auto-replies and keyword responses fire at the right times.
@@ -64,4 +64,4 @@ The starting values for everyone in your organization:
 - **Send voice notes** — shows a microphone in WhatsApp conversations so agents can record and send voice notes.
 
 !!! note "Billing"
-    **Billing** shows in the Settings menu marked **Soon**. It will be documented here once it's available.
+    For most organizations, the Interline team handles invoices, and changes to users, inboxes, and numbers go on your regular invoice. **Settings → Billing** (admins only) says so when that's the case. Contact support with any question about your plan or an invoice.

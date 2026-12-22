@@ -1,43 +1,34 @@
 ---
-description: Route incoming Interline conversations automatically — assign new messages to the right inbox, user, or tags with auto-assign rules.
+description: Assign Interline conversations automatically — to a team, a person, or back to the queue — and tag contacts as conversations come in.
 ---
 
-# Auto-Assign
+# Assign or Unassign
 
-Auto-assign rules decide where incoming messages land — they route conversations to the right [inbox](inboxes.md) or person automatically, so work doesn't pile into one queue. Auto-assign is a type of [Automation](automation.md).
+This automation decides who gets a conversation. Use it to share new conversations between a team, send them to one person, or put them back in the queue.
 
-Create one from **Automation → New Automation → Auto assign**. Setup is a four-step wizard: **Channels → Conditions → Actions → Review**.
+![The Assign form: assign to a team, a person, or nobody, with a live preview](../assets/media/auto-assign-form.png){ width="820" }
 
-![Creating an auto-assign rule: channels, conditions, and assignment actions](../assets/media/auto-assign.gif){ width="820" }
+## Set it up
 
-## 1. Channels
+1. Go to **Automation → New automation → Assign or unassign**.
+2. Under **Assign to**, choose:
+    - **A team** — Interline picks a member of the [team](teams.md) for you.
+    - **A person** — always the same teammate.
+    - **Nobody: put it back in the queue** — removes the current assignee.
+    - **Don't change the assignee** — useful when you only want to tag.
+3. Optionally, choose tags under **Tag the contact**.
+4. Under **Run on**, choose **Open conversation** (new or reopened conversations) or **Every message**.
+5. Choose the **Channels**, or leave **All channels** ticked.
+6. Click **Turn on**, or **Save as off** to finish later.
 
-Choose which channels the rule applies to. Leave it on **All channels (default)** to apply everywhere, or pick specific ones.
+## Assigning to a team
 
-## 2. Conditions (optional)
+- **How** — **Team default** follows the team's own setting. You can also pick **Round robin** (takes turns) or **Least busy** (fewest open conversations) for this automation.
+- **If no one is available, keep trying for** — how long Interline waits for someone to become available. The default is 3 minutes. If nobody is free by then, the run shows as **Failed** in the automation's activity and the conversation isn't assigned.
 
-Define *when* the rule should fire. With no conditions set, it runs on all incoming messages for the selected channels. You can also:
+## Good to know
 
-- **Add condition** — narrow the trigger (for example by the incoming number/address or other attributes). Conditions are optional.
-- **Skip if conversation is already assigned** — so the rule doesn't override an existing owner.
-- **Trigger assignment on** — **new or reopened conversations** (assign only when a conversation is first created or reopened) or every message.
+- Open **More options** to skip conversations that already have an assignee, or to add rules on the message, a contact tag, or a contact field.
+- To move a conversation to another inbox, use the **Move to another inbox** step in a [custom flow](custom-flows.md). The inbox new conversations land in is set on the [channel](channels.md#general).
 
-## 3. Actions (at least one required)
-
-Define what happens when the rule matches. At least one action is required:
-
-- **Assign to inbox** — move the conversation into a specific [inbox](inboxes.md).
-- **Assign to user** — assign it to a specific team member.
-- **Apply tags to contact** — apply one or more tags to the contact when the rule runs.
-
-A **summary** shows the actions you've configured.
-
-## 4. Review & save
-
-Review the rule and save. It becomes active and starts routing matching conversations immediately. Manage and pause it from the **Automation** list.
-
-!!! tip "Keep rules simple"
-    Start with a few clear routing rules (by channel, number, or address) and use **Skip if already assigned** so you don't step on conversations a human has taken. Review your rules if conversations land in the wrong inbox.
-
-!!! note "Related"
-    Auto-assign sends conversations to [inboxes](inboxes.md) and [users](users-roles.md). For time-based and keyword-based automations, see [Auto-Responders](auto-responders.md) and [Keyword Campaigns](../keywords/index.md).
+Related: [Teams](teams.md) and [More options](automation.md#more-options).

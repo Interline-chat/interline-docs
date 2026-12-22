@@ -1,61 +1,48 @@
 ---
-description: Create Interline keyword campaigns that auto-reply to words like HOURS or JOIN, add contacts to lists, and apply tags.
+description: Set up an Interline keyword reply — answer words like HOURS or MENU automatically, tag contacts, and add them to an audience.
 ---
 
-# Keyword Campaigns
+# Keyword Reply
 
-A keyword campaign replies automatically when a contact sends a message containing a specific word — text `HOURS` and get your opening times back, text `SIGN ME UP` and get added to a list. Keyword campaigns are a type of [Automation](../admin/automation.md), created and managed from the **Automation** area.
+A keyword reply answers when a customer sends a specific word. They text `HOURS` and get your opening times, or text `JOIN` and get added to an audience. It's a type of [Automation](../admin/automation.md).
 
-## Where keywords live
+![A keyword reply for the word hours, with the reply and a live preview](../assets/media/keyword-reply.png){ width="820" }
 
-Keyword campaigns are created under **Automation → New Automation → Keyword campaign**, and they appear in the **Automation** list alongside auto-responders and auto-assign rules, where you can pause, edit, or review them. (For the broader automation area, see [Automation](../admin/automation.md).)
+## Set it up
 
-## Building a keyword campaign
+1. Go to **Automation → New automation → Keyword reply**.
+2. Type a **keyword** and press **Enter**. Add as many as you need; any one of them triggers the reply.
+3. Choose how each keyword matches:
+    - **exactly** — the message is only that word.
+    - **contains** — the word appears anywhere in the message.
+    - **starts with** or **ends with**.
+4. Write the **Reply**. Leave it empty if you only want to tag the contact or add them to an audience.
+5. Turn on **Close the conversation after replying** if no one needs to follow up.
+6. Optionally, under **Also**, **Tag the contact** or **Add to audience**.
+7. Choose the **Channels**, or leave **All channels** ticked.
+8. Click **Turn on**, or **Save as off** to finish later.
 
-After naming it, you go through a four-step wizard: **Keywords → Conditions → Settings → Review**.
+Capital letters and extra spaces don't matter: `hours` also matches `HOURS`.
 
-![Creating a keyword campaign: trigger word, reply message, and settings](../assets/media/keyword-campaign.gif){ width="820" }
+!!! tip "Be careful with contains"
+    A short word set to **contains** can match messages you didn't expect. Use **exactly** unless you have a reason not to.
 
-### 1. Keywords
+You can personalize the reply with variables and a fallback, such as `{{firstName|there}}`. See [Use the customer's name](../admin/auto-responders.md#use-the-customers-name).
 
-Define the words that trigger the automation — when an inbound message matches **any** of them, the automation fires.
+## More options
 
-- **Match type** — how the keyword is matched (for example **Contains**), so you can decide whether the trigger word must be exact or just appear somewhere in the message.
-- **Keyword(s)** — type the trigger word (e.g. `HELP`, `HOURS`, `SALE`). Use **+ Add keyword** to trigger on several words with the same response.
-- **Reply message (optional)** — the automated reply sent when a keyword matches. **Leave it blank** if you only want to apply tags or add the contact to a list without sending a reply.
-- **Trigger on** — choose when it can fire: on **new or reopened conversations** (only the first message of a conversation) or on **every message**.
+- **Listen to** — **every message** (the default), or only **the message that opens a conversation**.
+- **Only reply** — **any time**, **when open**, or **when closed**, based on your business hours.
 
-### 2. Conditions
-
-Optionally narrow *when* the automation triggers beyond the keyword itself. Extra conditions are evaluated **alongside** the keywords using AND logic. With no conditions set, it triggers for any message matching a keyword.
-
-### 3. Settings
-
-Control the behavior and reach of the automation:
-
-- **Channels** — which channels it applies to (leave empty for all channels).
-- **Response frequency** — e.g. respond to **every message**, with a **cooldown period** (minutes before it can fire again for the same contact) to avoid spamming.
-- **Schedule** — **Anytime**, only during **Business hours**, or a **Custom schedule** (specific days/times).
-- **Don't send if the conversation is assigned to an agent** — so the automation stays out of the way once a human is handling the thread.
-- **Add contacts to an audience when this automation runs** — this is how "text SIGN ME UP to join" works: matching contacts are added to the list you choose.
-- **Apply tags to contact** — automatically tag contacts who trigger the keyword (useful for segmenting later).
-
-### 4. Review & save
-
-Review the configuration and save. The campaign goes live and starts responding to matching messages.
+The rest are shared with other automations. See [More options](../admin/automation.md#more-options).
 
 ## Common uses
 
-- **Info on demand** — `HOURS`, `LOCATION`, `MENU` reply with the relevant details.
-- **List sign-up** — `SIGN ME UP` / `JOIN` adds the contact to an audience (and optionally tags them), so they receive future [campaigns](../broadcast/index.md).
-- **Routing helpers** — a keyword tags or flags a conversation for follow-up.
+- **Quick answers** — `HOURS`, `LOCATION`, or `MENU`.
+- **Sign-ups** — `JOIN` adds the contact to an audience for your next [campaign](../broadcast/index.md).
+- **Sorting** — a keyword tags the contact so your team can filter for it later.
 
-!!! note "Keywords vs. auto-responders"
-    A **keyword campaign** responds based on a **specific word** the contact sends. An [auto-responder](../admin/auto-responders.md) responds based on **time** (e.g. after-hours). Both are automations and live in the same **Automation** area.
+!!! note "You don't need a keyword for STOP"
+    Opt-outs are handled for you. See [Opt-outs](../admin/automation.md#opt-outs).
 
-!!! note "One reply per match"
-    Keyword campaigns send a single automated reply per match — they're not back-and-forth conversations. For richer flows, hand off to an agent in the [Inbox](../agent/index.md).
-
-## Opt-outs
-
-Standard opt-out words like **STOP** are handled by the platform's compliance/unsubscribe handling, separate from your own keyword campaigns — you don't need to build a keyword for STOP.
+Need a back-and-forth, such as asking a question and acting on the answer? Build a [custom flow](../admin/custom-flows.md).

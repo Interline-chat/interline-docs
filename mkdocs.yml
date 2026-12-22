@@ -83,9 +83,10 @@ nav:
       - Broadcast: broadcast/index.md
       - Automation:
           - Overview: admin/automation.md
-          - Auto-Assign: admin/auto-assign.md
-          - Auto-Responders: admin/auto-responders.md
-          - Keyword Campaigns: keywords/index.md
+          - Auto-Reply: admin/auto-responders.md
+          - Keyword Reply: keywords/index.md
+          - Assign or Unassign: admin/auto-assign.md
+          - Custom Flows: admin/custom-flows.md
       - Reports: admin/reports.md
   - Integrations:
       - Zapier: integrations/zapier.md

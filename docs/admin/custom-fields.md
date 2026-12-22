@@ -26,7 +26,7 @@ Once created, the field appears on contact records (in the **Contact information
 
 Tags are simple labels you attach to contacts (e.g. **VIP**, **Wholesale**) to categorize and segment them. The **Tags** tab manages the shared tag list for your workspace, each tag with its color — click **New tag** to create one, and use a tag's **⋯ → Delete** to remove it, so everyone uses a consistent set.
 
-Agents apply tags to a contact from the [contact panel](../agent/contacts.md#the-expanded-panel), and tags can also be applied automatically by [keyword campaigns](../keywords/index.md) and [imports](contacts-import.md). Well-maintained tags power targeted [audiences](audiences.md) and [Broadcast](../broadcast/index.md) campaigns.
+Agents apply tags to a contact from the [contact panel](../agent/contacts.md#the-expanded-panel), and tags can also be applied automatically by [keyword replies](../keywords/index.md) and [imports](contacts-import.md). Well-maintained tags power targeted [audiences](audiences.md) and [Broadcast](../broadcast/index.md) campaigns.
 
 !!! tip "Custom fields vs. tags"
     Use a **custom field** when you need a *value* (a number, a date, a piece of text). Use a **tag** when you just need a *yes/no label* you can group by. Both help you segment contacts for campaigns.

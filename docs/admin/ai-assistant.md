@@ -1,16 +1,16 @@
 ---
-description: Set up the Interline AI Assistant — describe your business, set tone and language, add a knowledge base, track AI credit usage, and let agents draft and refine replies with AI.
+description: Set up the Interline AI Assistant — describe your business, set tone and language, add a knowledge base, track AI credit usage, use AI in automations, and let agents draft and refine replies with AI.
 ---
 
 # AI Assistant
 
 The AI Assistant helps agents write replies faster. It can **suggest a reply** to the customer's latest message, **write a draft** from a short description, and **refine** what an agent has typed. An agent always reviews and sends the message — the assistant never sends anything by itself.
 
-Set it up in **Settings → AI Assistant**. The page has three tabs: **General**, **Knowledge base**, and **Usage**.
+Set it up in **Settings → AI Assistant**. The page has four tabs: **General**, **Knowledge base**, **Usage**, and **Automations** (Beta).
 
 ## General
 
-![AI Assistant settings: About your business, Instructions, Tone, and Language](../assets/media/ai-assistant-general.png){ width="660" }
+![AI Assistant settings: Set up with AI, About your business, and Instructions](../assets/media/ai-assistant-general.png){ width="660" }
 
 | Setting | What to put there |
 |---------|-------------------|
@@ -21,12 +21,22 @@ Set it up in **Settings → AI Assistant**. The page has three tabs: **General**
 
 Click **Save changes** when you're done.
 
+### Set up with AI
+
+Don't want to start from a blank page? Two buttons at the top draft these settings for you:
+
+- **Fill out from my website** — enter your website, a short description, or both. You can also add the website to your knowledge base.
+- **Review my conversations** — reads your recent conversations, shows what customers ask most, and suggests instructions and knowledge base entries based on how your team already replies. Card numbers, emails, and phone numbers are masked before anything is sent to the AI provider.
+
+Nothing changes until you apply a suggestion.
+
 ### Features
 
 ![The Features section with the Suggest response and Use knowledge base toggles](../assets/media/ai-assistant-features.png){ width="703" }
 
 - **Suggest response** — adds a **Suggest response** button to the composer that drafts a reply to the customer's latest message.
 - **Use knowledge base** — drafts draw on your knowledge base. When the knowledge base has no answer, the draft says the team will check, instead of guessing.
+- **Ask AI about a contact** (Beta) — agents can ask questions about a contact and get an answer from its history. It only reads conversations that agent can open, including internal comments. Answers can be wrong, so agents should check the sources.
 
 !!! note "What is sent to the AI provider"
     When a reply is generated, the conversation history, these settings, and matching knowledge base content are sent to the AI provider.
@@ -77,11 +87,39 @@ What uses credits:
 | Generating or suggesting a reply | 1 |
 | Writing a new conversation message or a broadcast message with AI | 1 |
 | Building audience filters with AI | 1 |
-| Each AI step in a workflow | 3 |
+| Each AI step in an automation | 3 |
+| Asking AI about a contact, per question | 5 |
+| Filling out settings from your website | 5 |
+| Drafting an automation with **Build with AI** | 5 |
+| Reviewing your conversations | 10 |
 | Refining text, and voice note transcription | Free |
 
 !!! warning "When credits run out"
-    A notice appears on the Usage tab once your organization has used **80%** of the period's credits. At **100%**, AI drafting and workflow AI steps pause until the credits renew. Workflows keep running on their fallback paths. Agents who try an AI action see a message in the AI box saying the credits are used up.
+    A notice appears on the Usage tab once your organization has used **80%** of the period's credits. At **100%**, AI drafting and AI steps in automations pause until the credits renew. Automations keep running on their fallback paths. Agents who try an AI action see a message in the AI box saying the credits are used up.
+
+## Automations
+
+AI steps in a [custom flow](custom-flows.md#ask-ai) read a customer's message and decide which path the automation takes. Set them up on the **Automations** tab.
+
+![The Automations tab: the Use AI in automations switch, spending limits, and intents](../assets/media/ai-assistant-automations.png){ width="700" }
+
+- **Use AI in automations** — turns AI steps on or off for your organization. Only an admin can change it. While it's off, AI steps take their fallback path.
+- **Spending limits** — a daily and a monthly limit. Once one is reached, AI steps stop for the rest of that period and automations take their default path. Contact support to raise them.
+
+!!! note "What is sent to the AI provider"
+    The last few messages of that conversation, your business name and description, and your intents or question. Other conversations, internal notes, and contact details aren't sent. Card numbers, emails, and phone numbers that Interline detects are masked first.
+
+### Intents
+
+An intent is one thing a customer may want, such as *Order status*. The **Classify intent** step picks the one that fits.
+
+1. Click **New intent**.
+2. Enter a **Name**. The **Key** fills in by itself and can't be changed later.
+3. Describe **What the customer wants** in plain words, for example *Customer asks where an existing order is, or when it will be ready*.
+4. Add a few **Examples**, and under **Not this**, messages that look similar but mean something else.
+5. Click **Create intent**.
+
+You can have up to 30 active intents. Changing one affects every automation that uses it. To remove one, archive it; you can restore it later with **Show archived**. An intent used by an automation that's on can't be archived.
 
 ## How agents use it
 

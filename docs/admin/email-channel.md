@@ -53,7 +53,7 @@ Once the sign-in succeeds, Interline asks how this account should behave:
 ![The Configure Email Channel dialog](../assets/media/email-configure-modal.png){ width="820" }
 
 - **Channel Name** — how this account appears around Interline (channel pickers, settings). Defaults to the provider and address; rename it to something your team recognizes, like *Orders* or *Support*.
-- **Route emails to inbox** — which [inbox](inboxes.md) new email conversations land in. You can change this later, or layer on [auto-assign rules](auto-assign.md) for finer routing.
+- **Route emails to inbox** — which [inbox](inboxes.md) new email conversations land in. You can change this later, or add an [assign automation](auto-assign.md) to hand them to a person or team.
 - **Include junk & spam mail** — off by default. When enabled, messages that Google/Microsoft filed as spam also appear as conversations, so nothing legitimate slips through unseen.
 
 Click **Connect Account**. The account appears in your Email accounts list and starts syncing — incoming email shows up as conversations in the inbox you chose, and your team can reply from the [Inbox](../agent/index.md) like any other message.

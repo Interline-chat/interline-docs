@@ -42,11 +42,11 @@ Each member has an **Availability** toggle on the team page:
 Availability is set per team, so someone can be available in one team and busy in another. The **Last assigned** column shows when the team last gave each member a conversation.
 
 !!! note "If nobody is available"
-    When every member is set to **Busy**, the team has nobody to assign to, and conversations stay unassigned.
+    When every member is set to **Busy**, the team has nobody to assign to. The automation keeps trying for the time set in it (3 minutes by default). If nobody becomes available, the run shows as **Failed** and the conversation stays unassigned.
 
 ## Use a team in an automation
 
-Teams do nothing on their own — an automation has to assign to them. In [Automation](automation.md), create an **Assign or unassign** automation and choose the team as the assignee. Each matching conversation is then given to one team member according to the team's strategy.
+Teams do nothing on their own — an automation has to assign to them. In Automation, create an [**Assign or unassign**](auto-assign.md) automation and choose the team as the assignee. Each matching conversation is then given to one team member according to the team's strategy.
 
 ## Edit, deactivate, or delete a team
 

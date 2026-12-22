@@ -37,5 +37,5 @@ A **conversation** (or thread) is the running history of messages with one conta
 
 Start with [Mailboxes & Inboxes](mailboxes.md) to understand how messages are routed and grouped, then move on to [Reading & Replying](reading-and-replying.md).
 
-!!! note "Auto-responders, campaigns, and settings"
-    Automatic after-hours replies ([auto-responders](../admin/auto-responders.md)), outbound campaigns ([Broadcast](../broadcast/index.md)), and keyword automations ([Keywords](../keywords/index.md)) are configured by admins and managers — see the [Admin Guide](../admin/index.md).
+!!! note "Automations, campaigns, and settings"
+    Automatic after-hours replies ([auto-replies](../admin/auto-responders.md)), outbound campaigns ([Broadcast](../broadcast/index.md)), and keyword automations ([keyword replies](../keywords/index.md)) are configured by admins and managers — see the [Admin Guide](../admin/index.md).

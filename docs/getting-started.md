@@ -16,7 +16,7 @@ Prefer an app? Interline is also available for iPhone, Android, and as a desktop
 
 Once you're in, the screen is split into three areas:
 
-- **Left rail** — switch between the main areas: **Inbox**, **Campaigns** (Broadcast), **Automation** (auto-replies and Keywords), **Contacts**, and **Settings**.
+- **Left rail** — switch between the main areas: **Inbox**, **Campaigns** (Broadcast), **Automation** (auto-replies, keyword replies, and more), **Contacts**, and **Settings**.
 - **Conversation list** — the middle column, showing the messages in the currently selected inbox.
 - **Conversation / detail panel** — the right side, where you read and reply to the selected conversation and see contact details.
 
@@ -26,7 +26,7 @@ Once you're in, the screen is split into three areas:
 
 **Broadcast** (Campaigns) lets you send a single SMS or WhatsApp message out to a whole list of contacts at once — order reminders, holiday greetings, promotions. You can personalize each message with variables, preview it, and see how many recipients and segments it uses before sending. See the [Broadcast guide](broadcast/index.md).
 
-**Keywords** automatically replies when a client texts a specific word — text `HOURS` to get your opening times, or `SIGN ME UP` to be added to a contact list. Keywords are part of the **Automation** area. See the [Keywords guide](keywords/index.md).
+**Keyword replies** automatically answer when a client texts a specific word — text `HOURS` to get your opening times, or `SIGN ME UP` to be added to a contact list. They're part of the **Automation** area, with auto-replies, assignment, and custom flows. See the [Keyword Reply guide](keywords/index.md).
 
 ## Your first five minutes
 

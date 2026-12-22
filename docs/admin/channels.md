@@ -20,6 +20,8 @@ Expand a card (the chevron) to see the number of **active numbers/addresses** an
 
 Each channel type's settings page lists its numbers or addresses on the left. Click one to open its settings on the right. At the top you'll see its name — click the pencil to rename it — and whether it's **Connected**.
 
+**Make default** sets the channel that new messages and campaigns start from. Only one channel can be the default; click **Default** to remove it. Managers and admins can change it.
+
 The settings are split into tabs. Every channel has **General** and **Signature**; email and WhatsApp channels also have **Connection**, and WhatsApp has **Templates**.
 
 ### General
@@ -89,7 +91,7 @@ Every channel can carry a **default signature** — a sign-off appended to outgo
 The default is used by **every agent on that channel who hasn't set a personal signature** of their own — an agent's [personal signature](../agent/signatures.md) always takes priority. Agent variables resolve to whoever is sending, so a single default like `Thanks, {{agent.first_name}} · {{org.name}}` still personalizes itself per agent.
 
 1. Click **Add signature**.
-2. Type the signature. Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to insert dynamic values — see the [variables list](../agent/signatures.md#variables).
+2. Type the signature. On email channels you can format the text, add links, and [add a logo](../agent/signatures.md#email-formatting-and-logo). Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to insert dynamic values — see the [variables list](../agent/signatures.md#variables).
 3. Check the **Preview** next to the box, which shows the signature with the variables filled in.
 4. Click **Save signature**.
 
@@ -97,7 +99,7 @@ The default is used by **every agent on that channel who hasn't set a personal s
 
 A few things to know:
 
-- Signatures are **plain text** — HTML isn't supported.
+- **Email** signatures can have formatting and a logo. **SMS** and **WhatsApp** signatures are plain text, so keep them to one short line.
 - Once a signature is saved, the **Offer in the composer** toggle controls whether it's used: when it's off, agents without a personal signature get nothing in the composer.
 - **Delete** removes the default signature from the channel.
 - Only **managers and admins** can change a default signature. Agents see it read-only.
@@ -106,7 +108,7 @@ In the composer, agents see an **Insert signature** checkbox with a preview of w
 
 ## How channels relate to inboxes
 
-Each channel sends its new conversations to the inbox set under **Inbox** on its **General** tab. [Auto-assign rules](automation.md) can route conversations further. When sending a [campaign](../broadcast/index.md) or replying in the [Inbox](../agent/index.md), you choose which channel/number it goes out from.
+Each channel sends its new conversations to the inbox set under **Inbox** on its **General** tab. An [assign automation](auto-assign.md) can hand them to a person or team. When sending a [campaign](../broadcast/index.md) or replying in the [Inbox](../agent/index.md), you choose which channel/number it goes out from.
 
 !!! note
     If you need a new SMS or WhatsApp number connected, reach out to your Interline contact. Email accounts can be connected yourself — see [Connecting an Email Channel](email-channel.md).

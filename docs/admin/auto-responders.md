@@ -1,34 +1,44 @@
 ---
-description: Set up Interline auto-responders to automatically reply to incoming messages, including after-hours and business-hours replies.
+description: Set up an Interline auto-reply — answer incoming messages automatically when you're closed, all the time, or with different replies for open and closed hours.
 ---
 
-# Auto-Responders
+# Auto-Reply
 
-An auto-responder sends an automatic reply to incoming messages so clients aren't left wondering whether anyone received them — most often used to set expectations outside of working hours.
+An auto-reply answers incoming messages for you, so customers know their message arrived. It's most often used when you're closed. The conversation still lands in your inbox for a real reply later.
 
-## What an auto-responder does
+![An after-hours auto-reply with its own business hours and a live preview](../assets/media/auto-reply.png){ width="820" }
 
-When a client messages you, the auto-responder can immediately send back a message you've written in advance — for example, “Thanks for reaching out! Our office is closed right now. We'll get back to you when we reopen at 9am.” The client gets an instant acknowledgement, and the conversation still lands in your inbox for a real reply later.
+## Set it up
 
-## Different messages for different hours
+1. Go to **Automation → New automation → Auto-reply**.
+2. Under **When should we reply?** choose:
+    - **Only when we're closed** — replies outside business hours.
+    - **Always** — replies at any time.
+    - **One reply when open, another when closed** — you write two replies, and the right one goes out.
+3. Check the **Business hours**. It follows your [company hours](company-settings.md#business-hours). To use other hours for this automation only, click **Use different hours for this**.
+4. Write the **Reply**. For email you can also set a **Subject**.
+5. Optionally, under **Also**, **Tag the contact** or **Add to audience**.
+6. Choose the **Channels**, or leave **All channels** ticked.
+7. Click **Turn on**, or **Save as off** to finish later.
 
-Interline lets you set **separate auto-responder messages for different hours**, so the reply fits the moment:
+!!! warning "Set your business hours first"
+    If company hours aren't set up and you haven't set separate hours, Interline never counts you as closed, so a "closed" reply won't go out.
 
-- A **business-hours** message can reassure clients you'll respond shortly.
-- An **after-hours** message can tell them when you'll be back.
+## Use the customer's name
 
-Because the messages are tied to time windows, the right one goes out automatically depending on when the client writes — you don't have to switch anything on and off manually.
+Click **Insert variable** to add details like the contact's first name. Add a fallback after a `|` for contacts with no name saved:
+
+`Hi {{firstName|there}}, thanks for your message!`
+
+A contact named Maria gets "Hi Maria". Someone with no name gets "Hi there".
+
+## How often it replies
+
+By default, it replies only to the message that opens a conversation, so a customer who sends five messages gets one reply. To change that, open **More options** and set **How often: reply to** to **every message**.
+
+If you do, also set **Don't repeat within** so customers don't get the same reply over and over. The other settings there are covered in [More options](automation.md#more-options).
 
 !!! tip "Keep it short and useful"
-    A good auto-reply tells the client three things: that you received their message, when they can expect a response, and what to do if it's urgent. Keep it brief — especially on SMS, where length affects how the message is sent.
+    Say that you got the message, when they can expect an answer, and what to do if it's urgent.
 
-!!! note "Auto-responders vs. Keywords"
-    Auto-responders reply to *any* incoming message based on the **time** it arrives. [Keywords](../keywords/index.md) reply based on the **specific word** a client texts in. Use auto-responders for office hours; use Keywords for things like “text HOURS for our opening times.”
-
-## Setup
-
-Auto-responders are a type of [Automation](automation.md). To create one, go to **Automation → New Automation → Autoresponder**, then define the time windows and write the message for each. Manage and pause existing auto-responders from the **Automation** list.
-
----
-
-Related: [Keywords](../keywords/index.md) reply based on the specific word a client texts (rather than the time), and [Broadcast](../broadcast/index.md) sends outbound campaigns. For the agent-facing side of the Inbox, see the [Agent Guide](../agent/index.md).
+Related: [Keyword Reply](../keywords/index.md) answers based on the word a customer sends, not the time.
