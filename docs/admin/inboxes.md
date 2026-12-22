@@ -10,7 +10,7 @@ The **Settings → Inboxes** screen has two tabs: **Inboxes** and **[Custom View
 
 ## The inboxes list
 
-The **Inboxes** tab lists every inbox with its **team name**, **description**, **color**, and **member count**. Each row's menu (**⋯**) lets you edit or remove an inbox. The color is a visual marker that appears next to conversations so agents can tell at a glance which inbox a conversation belongs to.
+The **Inboxes** tab lists every inbox with its **name**, **description**, **color**, and **member count**. Click an inbox (or **⋯ → View / Edit**) to change its name, color, or members. The color is a visual marker that appears next to conversations so agents can tell at a glance which inbox a conversation belongs to.
 
 ## Creating an inbox
 
@@ -18,13 +18,18 @@ The **Inboxes** tab lists every inbox with its **team name**, **description**, *
 2. Enter an **Inbox Name** (required) — e.g. *Main Support*, *Sales*, *Billing*.
 3. Optionally add a **Description**.
 4. Pick an **Inbox Color**. A live **Preview** shows how the inbox will look in the conversation list.
-5. Click **Create Inbox**.
+5. Click **Create inbox**.
 
 ![Creating a new inbox: name, description, and color with a live preview](../assets/media/new-inbox.gif){ width="820" }
 
 ## Adding members
 
-A user's access to an inbox is controlled from **[User Management](users-roles.md)** — when you add or edit a user, you tick the inboxes they should belong to. The inbox list shows how many members each inbox has.
+You can manage inbox members from either side:
+
+- **From the inbox** — open the inbox. The **Agents** list shows everyone who works it. Click **+ Add Agent** to add people, or use a member's **⋯ → Remove from inbox**. Click **Save changes** at the bottom.
+- **From the user** — in **[Users](users-roles.md)**, open a user and tick the inboxes they should belong to.
+
+The inbox list shows how many members each inbox has.
 
 An agent only sees conversations in the inboxes they're a member of — plus any conversation assigned directly to them. See [Mailboxes & Inboxes](../agent/mailboxes.md) for the agent's view.
 

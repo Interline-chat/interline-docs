@@ -44,6 +44,10 @@ Review the summary — how many contacts will be created vs. updated — and con
 !!! tip "Prep your file first"
     A clean CSV imports best: one header row, a column for phone and/or email, and consistent phone formatting (include the country code, e.g. +1…). Phone or email is what lets Interline message the contact, so make sure at least one is present.
 
+## Import history
+
+To check how past imports went, go to **Settings → Contacts → Import history**. Each import shows the **file**, its **status**, how many rows were **imported** out of the total, how many **failed**, and the **date**. The **Import contacts** link at the top starts a new import.
+
 ## Audiences
 
 **Audiences** are the lists and segments you send campaigns to — either **Manual** (fixed lists) or **Dynamic** (rule-based, self-updating). You can drop imported contacts straight into an audience during step 1 above. For the full details on creating and using them, see [Audiences](audiences.md).

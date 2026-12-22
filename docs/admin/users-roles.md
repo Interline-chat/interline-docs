@@ -4,22 +4,27 @@ description: Add users to Interline and assign roles (Admin, Manager, Agent) and
 
 # Users & Roles
 
-Your team members are managed under **Settings → User Management**. From here you add people, set their role, control which inboxes they can see, and enable or disable accounts.
+Your team members are managed under **Settings → Users**. From here you add people, set their role, control which inboxes they can see, and remove people who leave.
 
 ## The user list
 
-The overview shows your **total users** and how many **inboxes** exist. Below it, a searchable table lists every user with their **name**, **role**, **status** (Active or Disabled), **email address**, and **last activity**. You can search by name and filter by role.
+The list shows every user with their **full name**, **role**, **status**, **email address**, and **last activity**, plus a count of users and inboxes in the top-right corner. You can search by name and filter by role.
 
-Each user's row menu (**⋯**) lets you edit them, change their role or inbox access, and disable or re-enable the account. **Disabling** a user keeps their history but blocks them from signing in — use it instead of deleting when someone leaves.
+**Status** is **Active** once someone has accepted their invitation, and **Disabled** while an [invitation](#invitations) is still waiting.
+
+Each user's row menu (**⋯**) has:
+
+- **View / Edit** — open the user to change their name, time zone, role, or inbox access. Click **Save changes** at the bottom when you're done.
+- **Delete** — remove the user from your organization. Their past activity stays. You can pick a teammate under **Reassign conversations to** so their open conversations move over, or leave it on **Unassign** so those conversations go back to no one.
 
 ## Adding a user
 
-1. Go to **Settings → User Management** and click **Add user**.
+1. Go to **Settings → Users** and click **Add user**.
 2. Enter the user's **email address** (required) — this is where their invitation is sent.
 3. Choose a **role** (required). See [roles](#roles) below.
 4. Optionally add a **first** and **last name** (they can also set these themselves on first sign-in).
 5. Under **Select Inboxes**, tick the inboxes this user should have access to (or **Select All**). A user only sees conversations in the inboxes assigned to them — plus anything assigned directly to them (see [Mailboxes & Inboxes](../agent/mailboxes.md)).
-6. Click **Add User**. They'll receive an **invitation email** with a link to activate their account — see [Invitations](#invitations) below.
+6. Click **Add user**. They'll receive an **invitation email** with a link to activate their account — see [Invitations](#invitations) below.
 
 ![Adding a new user: email, role, name, and inbox assignment](../assets/media/add-user.gif){ width="760" }
 
@@ -53,7 +58,7 @@ Once they accept, the status changes to **Active**.
 
 If an invitation expired, was lost, or went to spam:
 
-1. Go to **Settings → User Management** and click the user.
+1. Go to **Settings → Users** and click the user.
 2. In the **User Info** panel on the right, click **Resend Invitation**.
 
 ![A user who hasn't accepted yet: status Inactive, with the Resend Invitation button](../assets/media/users-resend-invitation.png){ width="820" }
@@ -63,7 +68,7 @@ The user gets a new email with a new link, valid for another 7 days. Earlier lin
 **Who can resend:** admins can resend for anyone. Managers can resend for agents and other managers, but not for admins.
 
 !!! tip "Invited the wrong address?"
-    The email address can't be changed on an invitation. Remove the user from their row menu (**⋮** → **Delete**) and add them again with the right address.
+    The email address can't be changed on an invitation. Remove the user from their row menu (**⋯** → **Delete**) and add them again with the right address.
 
 ## Roles
 
@@ -73,7 +78,7 @@ Interline uses role-based access. The roles are:
 - **Manager** — manages day-to-day operations and team workflows (broader than an agent, without full admin control).
 - **Agent** — front-line conversation handling in the inboxes they're assigned to.
 
-Set a user's role when you add them, and change it later from their row menu. Pick the least-privileged role that lets someone do their job — most conversation handlers are **Agents**.
+Set a user's role when you add them, and change it later from **⋯ → View / Edit**. Pick the least-privileged role that lets someone do their job — most conversation handlers are **Agents**.
 
 !!! note "Role permissions"
     Fine-grained permission configuration per role is part of the platform's RBAC model and will be expanded in these docs. For now, choose Admin / Manager / Agent based on the access summary above.

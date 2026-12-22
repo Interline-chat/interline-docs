@@ -1,5 +1,5 @@
 ---
-description: Connect and manage Interline channels — SMS, WhatsApp, and email — including channel status, default signatures, and how channels feed your inboxes.
+description: Connect and manage Interline channels — SMS, WhatsApp, and email — including routing to inboxes, default signatures, WhatsApp templates, and WhatsApp usage and Meta costs.
 ---
 
 # Channels
@@ -12,20 +12,39 @@ The Channels page shows a card for each channel type with a quick health summary
 
 - **SMS** — how many active numbers you have.
 - **WhatsApp** — how many active numbers you have.
-- **Email** — how many active sending addresses you have.
+- **Email** — how many active addresses you have.
 
-Expand a card (the chevron) to see its details: a **Channel status** toggle (turn the channel on/off), the number of **active numbers/addresses**, and **total messages today**. Each card also links to that channel's full **settings** (e.g. *WhatsApp Settings*, *Email Settings*) where its numbers/addresses are configured.
+Expand a card (the chevron) to see the number of **active numbers/addresses** and **total messages today**, and a link to that channel type's settings (**SMS Settings**, **WhatsApp Settings**, **Email Settings**).
+
+## A channel's settings
+
+Each channel type's settings page lists its numbers or addresses on the left. Click one to open its settings on the right. At the top you'll see its name — click the pencil to rename it — and whether it's **Connected**.
+
+The settings are split into tabs. Every channel has **General** and **Signature**; email and WhatsApp channels also have **Connection**, and WhatsApp has **Templates**.
+
+### General
+
+- **Inbox** — the [inbox](inboxes.md) new conversations from this channel land in.
+- **Send from this channel** — when on, agents can reply and send from this number or address. Switch it off to stop sending from a channel without removing it.
+- **Chat link** (WhatsApp) — a `wa.me` link customers can open to start a chat with this number. Use the copy button to grab it.
+- **Delete channel** — removes the channel. Past conversations stay readable. You'll type the channel name to confirm.
+
+### Connection
+
+How the channel is connected, and the button to fix it if it stops working.
+
+- **Email** — see [After connecting](email-channel.md#after-connecting) on the email page.
+- **WhatsApp** — shows how the number is connected through Meta, with a **Reconnect** button if messages stop sending or arriving (sign in with the same number). Under **Meta account** you'll find the **WhatsApp Business Account** ID, with a **WhatsApp Manager** link that opens it in Meta, and the **Phone number ID** — both with a copy button, handy when Meta support asks for them. **Business profile** shows the **verified name** customers see; change it in Meta Business Manager.
+
+SMS numbers don't have a Connection tab. A number provided by Interline shows **Provided by Interline** on its General tab — there's nothing to manage.
 
 ## Adding a number or address
 
-Connecting a new SMS number, WhatsApp number, or email address is done from the relevant channel's settings. Because phone numbers and WhatsApp Business accounts require provisioning and verification with the underlying providers, **SMS and WhatsApp channels are typically set up with the Interline team**. **Email is self-serve** — see [Connecting an Email Channel](email-channel.md).
+Each channel type's settings page has a link at the bottom of the list: **+ Activate new SMS number**, **+ Activate new WhatsApp number**, or **+ Add new email account**. Because phone numbers and WhatsApp Business accounts need provisioning and verification with the underlying providers, **SMS and WhatsApp channels are typically set up with the Interline team**. **Email is self-serve** — see [Connecting an Email Channel](email-channel.md).
 
 - **SMS** — a phone number capable of sending/receiving texts (and MMS for images).
 - **WhatsApp** — a WhatsApp Business number; outbound campaigns use **approved templates** (see [Broadcast](../broadcast/index.md)). If the Facebook sign-in window won't open on your network, see [Connecting WhatsApp: what needs to be allowed](#connecting-whatsapp-what-needs-to-be-allowed).
 - **Email** — connected self-serve by signing in with the Google or Microsoft account you want to use. See [Connecting an Email Channel](email-channel.md) for the step-by-step guide.
-
-!!! tip "Channel status toggle"
-    Use the **Channel status** toggle to pause a channel without removing it — useful during maintenance or if you temporarily stop using a number.
 
 ## Connecting WhatsApp: what needs to be allowed
 
@@ -39,25 +58,55 @@ During setup, Interline opens a Facebook sign-in in a pop-up window. Some compan
 
 Pop-ups must also be allowed for `app.interline.chat` in the browser (and in any pop-up blocker your company uses), because the Facebook sign-in opens in a pop-up window.
 
+## WhatsApp templates
+
+Outside WhatsApp's 24-hour reply window, and for campaigns, WhatsApp only lets you send **approved templates**. Open a WhatsApp number's **Templates** tab to see its templates with their **status** (for example *Approved*) and **category** (for example *Utility*). Click a template to see a preview of how it looks on the customer's phone.
+
+- **Create new template** — write a new template and send it to Meta for review.
+- **Sync templates** — pull in the latest templates and review results from Meta.
+- **WhatsApp Manager** — opens your template list in Meta. In a template's preview, **View in Meta** opens that template.
+
+## WhatsApp usage and Meta costs
+
+WhatsApp messages are billed by Meta, and you pay Meta directly. To see what you've sent, click **Usage** at the bottom of the numbers list in **WhatsApp Settings**.
+
+![WhatsApp Usage: messages and Meta's estimated cost, by category and by account](../assets/media/whatsapp-usage.png){ width="830" }
+
+- Pick **Last 7 days**, **Last 30 days**, or **Last 90 days**.
+- **Messages** and **Estimated cost** add up all your WhatsApp Business Accounts.
+- **By category** splits messages and cost by Meta's pricing category (for example *Service*, *Utility*, *Marketing*).
+- **By account** shows each WhatsApp Business Account with its numbers, messages, and cost. **Billing & payments** opens that account's payment settings in Meta.
+
+!!! note "An estimate, not an invoice"
+    Costs are Meta's estimates. Your actual charges are on your Meta invoice.
+
+Usage is visible to users who can see [Reports](reports.md).
+
 ## Default signature
 
-Every channel can carry a **default signature** — a sign-off appended to outgoing messages on that channel. You'll find it in the channel's settings: **Settings → Channels**, open the channel type's settings (e.g. *SMS Settings*), select the number or address, and scroll to **Default signature**.
+Every channel can carry a **default signature** — a sign-off appended to outgoing messages on that channel. Set it on the channel's **Signature** tab: **Settings → Channels**, open the channel type's settings (e.g. *Email Settings*), select the number or address, and open **Signature**.
 
 The default is used by **every agent on that channel who hasn't set a personal signature** of their own — an agent's [personal signature](../agent/signatures.md) always takes priority. Agent variables resolve to whoever is sending, so a single default like `Thanks, {{agent.first_name}} · {{org.name}}` still personalizes itself per agent.
 
+1. Click **Add signature**.
+2. Type the signature. Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to insert dynamic values — see the [variables list](../agent/signatures.md#variables).
+3. Check the **Preview** next to the box, which shows the signature with the variables filled in.
+4. Click **Save signature**.
+
+![Adding a default signature on a channel's Signature tab, with variable buttons and a live preview](../assets/media/signatures-channel-default.png){ width="800" }
+
 A few things to know:
 
-- Signatures are **plain text** — HTML isn't supported — and they take the same **variables** as personal signatures; see the [variables list](../agent/signatures.md#variables).
-- The **Enable signature** toggle controls whether the default is offered at all: when it's off, agents without a personal signature get nothing in the composer.
-- The **Preview** shows the resolved result as you type; **Save signature** applies it, and **Delete** removes it from the channel.
-
-![Default signature in a channel's settings](../assets/media/signatures-channel-default.png){ width="820" }
+- Signatures are **plain text** — HTML isn't supported.
+- Once a signature is saved, the **Offer in the composer** toggle controls whether it's used: when it's off, agents without a personal signature get nothing in the composer.
+- **Delete** removes the default signature from the channel.
+- Only **managers and admins** can change a default signature. Agents see it read-only.
 
 In the composer, agents see an **Insert signature** checkbox with a preview of what will be appended, and can switch it off for a single message — see [Signatures](../agent/signatures.md#in-the-composer) in the Agent Guide.
 
 ## How channels relate to inboxes
 
-Incoming messages on a channel are routed into [inboxes](../agent/mailboxes.md) so your team can work them. Which inbox a message lands in is governed by your [Auto-assign rules](automation.md). When sending a [campaign](../broadcast/index.md) or replying in the [Inbox](../agent/index.md), you choose which channel/number it goes out from.
+Each channel sends its new conversations to the inbox set under **Inbox** on its **General** tab. [Auto-assign rules](automation.md) can route conversations further. When sending a [campaign](../broadcast/index.md) or replying in the [Inbox](../agent/index.md), you choose which channel/number it goes out from.
 
 !!! note
-    Exact setup screens for SMS and WhatsApp vary by provider and are being expanded in these docs. If you need a new number connected, reach out to your Interline contact. Email accounts can be connected yourself — see [Connecting an Email Channel](email-channel.md).
+    If you need a new SMS or WhatsApp number connected, reach out to your Interline contact. Email accounts can be connected yourself — see [Connecting an Email Channel](email-channel.md).

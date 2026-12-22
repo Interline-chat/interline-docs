@@ -13,11 +13,11 @@ Connecting takes about two minutes and doesn't require any DNS or IT setup: you 
 
 ## Open the Email channel settings
 
-Go to **Settings → Channels**. You'll see a card for each channel type — SMS, WhatsApp, and Email. Expand the **Email** card (the chevron) to see its health at a glance — channel status, how many addresses are active, and messages sent today — then click **Email Settings**.
+Go to **Settings → Channels**. You'll see a card for each channel type — SMS, WhatsApp, and Email. Expand the **Email** card (the chevron) to see how many addresses are active and how many messages went out today, then click **Email Settings**.
 
 ![Opening Email settings: Channels page → expand the Email card → Email Settings](../assets/media/email-open-settings.gif){ width="820" }
 
-The Email settings page lists every connected account on the left. Selecting one shows its channel settings: its name, address, which inbox it feeds, and its connection status.
+The Email settings page lists every connected account on the left. Selecting one shows its settings on the right, in three tabs: **General**, **Connection**, and **Signature**.
 
 ## Connect the account
 
@@ -60,12 +60,24 @@ Click **Connect Account**. The account appears in your Email accounts list and s
 
 ## After connecting
 
-From the same Email settings page you can, per account:
+Select the account in **Email Settings** to manage it.
 
-- **Rename the channel** or move it to a different inbox, then **Save settings**.
-- **Toggle Channel Status** to pause the address without disconnecting it.
-- **Refresh Connection** if the account was disconnected (for example after a password change at the provider).
-- **Sync folders** to pull in the folder list again after changes on the provider side.
+**General**
+
+- **Rename** the channel — click the pencil next to its name.
+- **Inbox** — move it to a different inbox.
+- **Send from this channel** — switch it off to stop agents sending from this address without disconnecting it.
+- **Delete channel** — remove the account. Past conversations stay readable.
+
+**Connection**
+
+- **Check connection** — test that Interline can still reach the account.
+- **Reconnect** — sign in to Google or Microsoft again, for example after a password change at the provider.
+- **Bring in junk & spam** — when on, mail your provider marked as junk or spam opens as a conversation.
+- **Outlook folders → Sync now** (Microsoft) — re-sync your spam, junk, and trash folders after changes on the Outlook side.
+- **Import Google contacts** (Google) — adds the account's address book to [Contacts](../agent/contacts.md), tagged *Google Contacts (address)* so you can filter them. **Re-sync** imports it again later.
+
+**Signature** — the channel's [default signature](channels.md#default-signature).
 
 !!! note "Disconnecting an account"
     Removing an email account stops new mail from syncing, but existing conversations stay in Interline. You can also revoke Interline's access from your Google or Microsoft security settings — the channel will then show as disconnected until you reconnect it.
@@ -74,5 +86,5 @@ From the same Email settings page you can, per account:
 
 - **The sign-in window closed but nothing happened** — pop-ups may be blocked. Allow pop-ups for Interline and try again.
 - **Wrong account got connected** — disconnect it, then reconnect and pick the right account in the provider's account chooser.
-- **Channel shows as disconnected** — use **Refresh Connection** on the Email settings page. This usually happens after a password change or when your organization's IT revokes third-party access.
+- **Channel shows as disconnected** — open the account's **Connection** tab and click **Reconnect**. This usually happens after a password change or when your organization's IT revokes third-party access.
 - **Microsoft 365 says "Need admin approval"** — some organizations require an IT admin to approve new apps before employees can connect them. See [Microsoft 365: Admin Approval Required](microsoft-admin-approval.md) for what to do (and what your admin needs to click), then sign in again.

@@ -46,12 +46,14 @@ A scheduled message appears in the conversation marked **Scheduled for** with it
 
 ### Your send preferences
 
-Click your **profile avatar** → **Preferences** to set how sending works for you:
+Click your **name** (top right) → **View profile** → **Preferences** to set how sending works for you:
 
 ![The Preferences page with Default send button and Send shortcut](../assets/media/preferences-send.png){ width="658" }
 
 - **Default send button** — whether the main button is **Send** or **Send and close**. The other action stays in the menu next to it. *Organization default* follows what your admin set for the workspace.
 - **Send shortcut** — the key that sends a reply: **Enter**, or **Ctrl + Enter** (**⌘ + Enter** on a Mac). With **Enter**, press **Shift + Enter** to start a new line. The shortcut isn't used on mobile.
+
+If the page says **Your organization manages these settings**, your admin has turned off **Members can change these** in [Company Settings](../admin/company-settings.md#composer), and everyone uses the organization's values.
 
 ## Writing with AI
 
@@ -64,6 +66,9 @@ If your admin has set up the [AI Assistant](../admin/ai-assistant.md), the compo
 - **Refine draft** — click the **wand** icon when you've already typed something to **Fix spelling**, **Fix grammar**, **Fix tone**, or **Fix all**. Click **Undo** if you prefer your original.
 
 Nothing is sent automatically — the text lands in the editor for you to review, edit, and send.
+
+!!! note "AI credits"
+    Suggesting and writing replies use your organization's AI credits; refining a draft is free. If the credits are used up, the AI box says so and AI drafting pauses until they renew — ask your admin, who can check usage under [AI Assistant → Usage](../admin/ai-assistant.md#usage).
 
 ## Canned replies
 

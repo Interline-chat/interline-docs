@@ -8,7 +8,7 @@ Notifications keep you on top of what needs your attention without constantly sc
 
 ## Opening notification settings
 
-Click your **profile avatar** in the top-right corner and choose **Notifications** (you'll land on **Settings → Notifications**). These settings are **personal** — each user configures their own; they don't affect teammates.
+Click your **name** in the top-right corner and choose **Notifications**. The page sits under your profile, next to **Profile**, **Preferences**, and **Signatures** — it's not in the main **Settings** menu. These settings are **personal** — each user configures their own; they don't affect teammates.
 
 ![The Notifications settings page: browser-permission banner, the per-event In-app / Desktop / Email matrix, and notification sound](../assets/media/notifications-settings.png){ width="658" }
 

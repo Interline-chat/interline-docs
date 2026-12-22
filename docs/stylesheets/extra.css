@@ -77,3 +77,33 @@
   height: 1.6rem;
   width: auto;
 }
+
+/* ===========================================================================
+   Ask AI chat bubble (docs/javascripts/ask-ai.js)
+   Uses the site's own colors so it follows the light/dark toggle.
+   =========================================================================== */
+chat-bubble-snippet {
+  --search-snippet-primary-color: var(--interline-blue-dark);
+  --search-snippet-primary-hover: #0057ad;
+  --search-snippet-user-message-bg: var(--interline-blue-dark);
+  --search-snippet-user-message-text: #ffffff;
+  --search-snippet-background: var(--md-default-bg-color);
+  --search-snippet-surface: var(--md-code-bg-color);
+  --search-snippet-hover-background: var(--md-default-fg-color--lightest);
+  --search-snippet-assistant-message-bg: var(--md-code-bg-color);
+  --search-snippet-assistant-message-text: var(--md-typeset-color);
+  --search-snippet-text-color: var(--md-typeset-color);
+  --search-snippet-text-secondary: var(--md-default-fg-color--light);
+  --search-snippet-text-description: var(--md-default-fg-color--light);
+  --search-snippet-border-color: var(--md-default-fg-color--lightest);
+  --search-snippet-font-family: var(--md-text-font-family);
+  --search-snippet-border-radius: 12px;
+}
+chat-bubble-snippet[hidden] {
+  display: none;
+}
+@media print {
+  chat-bubble-snippet {
+    display: none;
+  }
+}

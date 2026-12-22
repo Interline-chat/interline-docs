@@ -13,7 +13,7 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 | Area | What it covers |
 |------|----------------|
 | [Dashboard](dashboard.md) | Live queue, open conversations per agent, and message volume. |
-| [Company Settings](company-settings.md) | Organization info, timezone, address, and business hours. |
+| [Company Settings](company-settings.md) | Organization info, timezone, business hours, and workspace preferences. |
 | [Channels](channels.md) | Connecting and managing SMS, WhatsApp, and Email channels. |
 | [Users & Roles](users-roles.md) | Adding users, assigning roles (Admin / Manager / Agent) and inbox access. |
 | [Teams](teams.md) | Groups of users that automations assign conversations to. |
@@ -23,7 +23,7 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 | [Audiences](audiences.md) | Manual and dynamic lists you send campaigns to. |
 | [Custom Fields & Tags](custom-fields.md) | Custom contact fields and the shared tag list. |
 | [Canned Replies](canned-messages.md) | Building the shared library of pre-written replies (with {variables}). |
-| [AI Assistant](ai-assistant.md) | AI-drafted replies: business context, tone, and knowledge base. |
+| [AI Assistant](ai-assistant.md) | AI-drafted replies: business context, tone, knowledge base, and AI credit usage. |
 | [Broadcast (Campaigns)](../broadcast/index.md) | Sending SMS / WhatsApp campaigns to lists. |
 | [Automation](automation.md) | Auto-assign routing, auto-responders, and keyword campaigns. |
 | [Reports](reports.md) | Response times, agent performance, message and broadcast delivery. |
@@ -35,15 +35,26 @@ If you're a front-line agent handling conversations, see the [Agent Guide](../ag
 - **Campaigns** (left nav) → [Broadcast](../broadcast/index.md).
 - **Automation** (left nav) → [Automation](automation.md): auto-assign, auto-responders, keyword campaigns.
 - **Contacts** (left nav) → [Importing Contacts](contacts-import.md), [Audiences](audiences.md).
-- **Settings → Company Settings** → [Company Settings](company-settings.md).
-- **Settings → User Management** → [Users & Roles](users-roles.md).
-- **Settings → Teams** → [Teams](teams.md).
-- **Settings → Channels** → [Channels](channels.md).
-- **Settings → Messages** → [Canned Replies](canned-messages.md).
-- **Settings → Inboxes** → [Inboxes](inboxes.md) and [Custom Views](custom-views.md).
-- **Settings → Contacts** → [Custom Fields & Tags](custom-fields.md).
-- **Settings → AI Assistant** → [AI Assistant](ai-assistant.md).
-- **Settings → Integrations** → [API keys](../api/index.md), [Webhooks](../api/webhooks.md), and [Zapier](../integrations/zapier.md).
+**Settings** (left nav) opens on **Company**. A menu down the left side of every settings page groups the rest into **Workspace** and **Messaging**:
+
+**Workspace**
+
+- **Company** → [Company Settings](company-settings.md).
+- **Users** → [Users & Roles](users-roles.md).
+- **Teams** → [Teams](teams.md).
+- **Integrations** (admins only) → [API keys](../api/index.md), [Webhooks](../api/webhooks.md), and [Zapier](../integrations/zapier.md).
+
+**Messaging**
+
+- **Channels** → [Channels](channels.md) and [Connecting Email](email-channel.md).
+- **Messages** → [Canned Replies](canned-messages.md).
+- **Inboxes** → [Inboxes](inboxes.md) and [Custom Views](custom-views.md).
+- **Contacts** → [Custom Fields & Tags](custom-fields.md) and import history.
+- **AI Assistant** → [AI Assistant](ai-assistant.md), including AI credit usage.
+
+Each settings page has a **Learn more** link in its top-right corner that opens the matching help article.
+
+Your own notifications, send preferences, and signature aren't under Settings — they're under your profile (click your name, top right). See [Notifications](../agent/notifications.md) and [Signatures](../agent/signatures.md).
 
 !!! note "Coming soon"
-    **Billing** (subscription and payment methods) appears in the app marked *coming soon* and will be documented here once available.
+    **Billing** (subscription and payment methods) appears in the Settings menu marked **Soon** and will be documented here once available.

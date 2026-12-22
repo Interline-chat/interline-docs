@@ -18,21 +18,21 @@ If you have a personal signature on a channel, it **replaces that channel's defa
 Click your name (top right) → **View profile** → **Signatures**.
 
 1. Pick the **Channel**. Signatures are per channel, so you can sign emails one way and texts another — a fuller signature on email, a short one on SMS.
-2. Turn on **Enable signature**.
-3. Type your signature. Use the **Insert variable** menu to drop in dynamic values like your name or the company website (see [Variables](#variables) below).
-4. The **Preview** below the editor shows exactly how it will read, with the variables filled in.
+2. Click **Add signature**.
+3. Type your signature. Click the variable buttons under the box (**Agent first name**, **Company name**, and so on) to drop in dynamic values (see [Variables](#variables) below).
+4. The **Preview** next to the box shows exactly how it will read, with the variables filled in.
 5. Click **Save signature**, then repeat for any other channels you send from.
 
-![Personal signature settings with a live preview](../assets/media/signatures-personal.png){ width="820" }
+![Adding a personal signature: channel, signature box with variable buttons, and a live preview](../assets/media/signatures-personal.png){ width="772" }
 
 !!! note "Turning it off"
-    If you switch **Enable signature** off for a channel, the channel's default signature is used instead — if the admin has set one.
+    Once your signature is saved, an **Offer in the composer** toggle appears above it. Switch it off and the channel's default signature is used instead — if the admin has set one. **Delete** removes your signature for that channel.
 
 ## Variables
 
-Signatures are **plain text** — HTML isn't supported — but they can include **variables**: placeholders that fill in automatically when the message is sent. Insert them from the **Insert variable** menu, or type them directly.
+Signatures are **plain text** — HTML isn't supported — but they can include **variables**: placeholders that fill in automatically when the message is sent. Insert them with the variable buttons under the signature box, or type them directly.
 
-![The Insert variable menu in the signature editor](../assets/media/signatures-variables.png){ width="820" }
+![The signature editor: variable buttons under the box and a live preview](../assets/media/signatures-channel-default.png){ width="800" }
 
 | Variable | Fills in with |
 | --- | --- |

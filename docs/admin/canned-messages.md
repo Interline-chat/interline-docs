@@ -10,7 +10,7 @@ Agents use these from the reply editor in the [Inbox](../agent/reading-and-reply
 
 ## The canned replies list
 
-**Settings → Messages** shows every canned reply with its **name**, a **text snippet** (preview of the content), and its **status** (Active). You can search by name and filter by channel. Each row's menu (**⋯**) lets you edit or remove a reply.
+**Settings → Messages** shows every canned reply with its **name**, a **text snippet** (preview of the content), and its **status** (Active or Inactive). You can search by name and filter by channel. Each row's menu (**⋯**) has **View / Edit**, **Disable** (sets the reply to inactive), and **Delete**. Drag a reply by the handle on the left of its row to change the order.
 
 ## Creating a canned reply
 

@@ -107,6 +107,7 @@ extra_css:
 # It subscribes to Material's document$ so it survives navigation.instant.
 extra_javascript:
   - javascripts/scalar.js
+  - javascripts/ask-ai.js
 
 # ---------------------------------------------------------------------------
 # Plugins
