@@ -33,7 +33,7 @@ Click **Upload contacts** to open the import wizard. It has three steps: **Uploa
 
 Then click **Next Step**.
 
-![Import step 1: upload a CSV, set tags, audiences, and duplicate strategy](../assets/media/contacts-import.gif){ width="820" }
+![Importing contacts: upload a CSV, add a tag, choose the duplicate strategy, and map the columns](../assets/media/contacts-import.gif){ width="820" }
 
 ### Step 2 — Map fields
 

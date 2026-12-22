@@ -16,7 +16,7 @@ Custom fields add extra, structured data to every contact (for example *Company 
 
 1. Go to **Settings → Contacts → Custom fields** and click **New custom field**.
 2. Enter a **Name** — the human-readable label (e.g. *Company Size*).
-3. Enter a **Key** — the identifier used in the **API and exports** (e.g. `company_size`). Keep it lowercase with underscores and don't change it later, since integrations rely on it.
+3. Check the **Key** — the identifier used in the **API and exports** (e.g. `company_size`). It fills in from the name. Keep it lowercase with underscores and don't change it later, since integrations rely on it.
 4. Choose a **Type** so the field captures the right kind of value: **Text**, **Number**, **Date**, **Time**, **List**, **Checkbox**, **URL**, or **Email**.
 5. Click **Create field**.
 

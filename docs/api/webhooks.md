@@ -19,7 +19,7 @@ Manage them from the **Webhooks** tab in [**Settings → Integrations**](https:/
 5. Tick the **Events** you want delivered to this endpoint (or **Select all**).
 6. Click **Create Webhook**.
 
-![Create webhook dialog with endpoint URL, signing secret, and events](../assets/media/api-create-webhook.png){ width="760" }
+![Create webhook dialog with endpoint URL, signing secret, and events](../assets/media/api-create-webhook.png){ width="450" }
 
 !!! warning "Save the signing secret — it's shown only once"
     The signing secret is what your server uses to verify that incoming webhook requests really came from Interline. Copy it before saving — it won't be shown again. Use the refresh button in the dialog to generate a new one if needed.

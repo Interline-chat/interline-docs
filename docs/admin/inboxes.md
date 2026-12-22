@@ -21,8 +21,9 @@ The **Inboxes** tab lists every inbox with its **name**, **description**, **colo
 3. Optionally add a **Description**.
 4. Pick an **Inbox Color**. A live **Preview** shows how the inbox will look in the conversation list.
 5. Click **Create inbox**.
+6. Tick the agents who should work this inbox and click **Add**. You can also do this later — see [Adding members](#adding-members).
 
-![Creating a new inbox: name, description, and color with a live preview](../assets/media/new-inbox.gif){ width="820" }
+![Creating a new inbox: name, description, and color, then adding agents](../assets/media/new-inbox.gif){ width="820" }
 
 ## Adding members
 

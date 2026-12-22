@@ -17,7 +17,7 @@ The reference is interactive — browse every endpoint, see request/response sch
 3. Give the key a descriptive name (e.g. "CRM integration"), pick an expiration, and choose its scopes.
 4. Click **Create API Key**.
 
-![Create API key dialog with name, expiration, and scopes](../assets/media/api-create-key.png){ width="760" }
+![Create API key dialog with name, expiration, and scopes](../assets/media/api-create-key.png){ width="420" }
 
 **Expiration** — keys can live forever (**Never**) or expire automatically after **7 days**, **30 days**, **90 days**, or **1 year**. Expiring keys are a good habit for short-lived integrations and testing.
 

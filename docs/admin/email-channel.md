@@ -52,7 +52,7 @@ Click **+ Add new email account** (bottom of the accounts list). A dialog asks w
 
 Once the sign-in succeeds, Interline asks how this account should behave:
 
-![The Configure Email Channel dialog](../assets/media/email-configure-modal.png){ width="820" }
+![The Configure Email Channel dialog](../assets/media/email-configure-modal.png){ width="460" }
 
 - **Channel Name** — how this account appears around Interline (channel pickers, settings). Defaults to the provider and address; rename it to something your team recognizes, like *Orders* or *Support*.
 - **Route emails to inbox** — which [inbox](inboxes.md) new email conversations land in. You can change this later, or add an [assign automation](auto-assign.md) to hand them to a person or team.

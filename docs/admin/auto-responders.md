@@ -8,7 +8,7 @@ An auto-reply answers incoming messages for you, so customers know their message
 
 [Open a new auto-reply in Interline :lucide-arrow-right:](https://app.interline.chat/automation/create/auto-reply){ .md-button target="_blank" rel="noopener" }
 
-![An after-hours auto-reply with its own business hours and a live preview](../assets/media/auto-reply.png){ width="820" }
+![An after-hours auto-reply that uses company hours, with a live preview](../assets/media/auto-reply.png){ width="820" }
 
 ## Set it up
 
